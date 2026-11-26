@@ -1,0 +1,6131 @@
+{
+  "version": 1,
+  "name": "Eurosense Estuarine maps",
+  "description": "Estuarine mappings",
+  "proxyImages": true,
+  "defaultMap": "map-DTTAYyRt",
+  "defaultPerspective": null,
+  "attributeRelevance": {},
+  "attributes": [
+    {
+      "_id": "attr-51ZfaXCF",
+      "name": "Author",
+      "format": "string",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "autocomplete",
+      "locked": false,
+      "values": [],
+      "sort": false,
+      "cluster": true
+    },
+    {
+      "_id": "attr-4fpn6GZN",
+      "name": "Connection Type",
+      "format": "string",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "list",
+      "locked": true,
+      "values": [
+        "related to",
+        "assigned to",
+        "opposes",
+        "promotes",
+        "Same",
+        "Opposite",
+        "+",
+        "-",
+        "++",
+        "+-",
+        "-+",
+        "--"
+      ],
+      "sort": false,
+      "cluster": false
+    },
+    {
+      "_id": "attr-RGzzLZzP",
+      "name": "Description",
+      "format": "text",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "none",
+      "locked": false,
+      "values": [],
+      "sort": false,
+      "cluster": false
+    },
+    {
+      "_id": "attr-X9ClJTng",
+      "name": "Element Type",
+      "format": "string",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "list",
+      "locked": true,
+      "values": [
+        "Role",
+        "Constraint",
+        "Constructor",
+        "Action",
+        "Actor",
+        "Person",
+        "Organization"
+      ],
+      "sort": false,
+      "cluster": true
+    },
+    {
+      "_id": "attr-1erxfaPx",
+      "name": "Image",
+      "format": "image",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "autocomplete",
+      "locked": false,
+      "values": [],
+      "sort": false,
+      "cluster": true
+    },
+    {
+      "_id": "attr-dlcF2MlE",
+      "name": "Label",
+      "format": "string",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "autocomplete",
+      "locked": false,
+      "values": [],
+      "sort": false,
+      "cluster": false
+    },
+    {
+      "_id": "attr-M7JjWD41",
+      "name": "Level",
+      "format": "string",
+      "private": false,
+      "limit": "none",
+      "category": "General",
+      "prompt": "list",
+      "locked": true,
+      "values": [
+        "1 Individual",
+        "2 niche",
+        "3 organizational",
+        "4 local",
+        "5 regional",
+        "6 national",
+        "7 EU",
+        "8 global",
+        "9 meta"
+      ],
+      "sort": false,
+      "cluster": true
+    },
+    {
+      "_id": "attr-rrv34f1k",
+      "name": "Loop Type",
+      "format": "string",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "list",
+      "locked": false,
+      "values": [
+        "Reinforcing",
+        "Balancing",
+        "Vicious",
+        "Virtuous",
+        "Stabilizing",
+        "Stagnating"
+      ],
+      "sort": false,
+      "cluster": false
+    },
+    {
+      "_id": "attr-MV2CLlRz",
+      "name": "Tags",
+      "format": "string",
+      "private": false,
+      "limit": "none",
+      "category": "General",
+      "prompt": "autocomplete",
+      "locked": false,
+      "values": [],
+      "sort": false,
+      "cluster": true
+    },
+    {
+      "_id": "attr-LdgLySHg",
+      "name": "energy",
+      "format": "string",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "list",
+      "locked": false,
+      "values": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "sort": false,
+      "cluster": true
+    },
+    {
+      "_id": "attr-FcOQm8R5",
+      "name": "priority",
+      "format": "string",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "list",
+      "locked": false,
+      "values": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "sort": false,
+      "cluster": true
+    },
+    {
+      "_id": "attr-TvBkGgJB",
+      "name": "time",
+      "format": "string",
+      "private": false,
+      "limit": 1,
+      "category": "General",
+      "prompt": "list",
+      "locked": false,
+      "values": [
+        "Short-term",
+        "Long-term",
+        "Medium",
+        "Ongoing",
+        "Medium-term"
+      ],
+      "sort": false,
+      "cluster": true
+    },
+    {
+      "_id": "attr-h4hNjypw",
+      "name": "titles of related stories",
+      "format": "text",
+      "private": false,
+      "limit": "none",
+      "category": "General",
+      "prompt": "autocomplete",
+      "locked": false,
+      "values": [],
+      "sort": false,
+      "cluster": true
+    }
+  ],
+  "elements": [
+    {
+      "_id": "elem-01WP7Ys2",
+      "attributes": {
+        "label": "Environment",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-14qDAzLG",
+      "attributes": {
+        "label": "Elections",
+        "element type": "constructor",
+        "description": "Elections are"
+      }
+    },
+    {
+      "_id": "elem-17zEmtHz",
+      "attributes": {
+        "label": "Car  industry",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ]
+      }
+    },
+    {
+      "_id": "elem-1L75Nrcs",
+      "attributes": {
+        "label": "Scam call centres",
+        "element type": "Constructor",
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-1N3wKfqQ",
+      "attributes": {
+        "label": "Schools",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-1W1WTz0D",
+      "attributes": {
+        "label": "Media",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-1iEzqMYx",
+      "attributes": {
+        "label": "AI Bubble risk",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-1oELXLCh",
+      "attributes": {
+        "label": "Society / community",
+        "element type": "Actor",
+        "energy": "High",
+        "time": "Medium-term"
+      }
+    },
+    {
+      "_id": "elem-28LJ7KJw",
+      "attributes": {
+        "label": "Students",
+        "energy": "Medium",
+        "time": "Medium-term",
+        "titles of related stories": "AI als hulpje bij scriptie; Help of Chatgpt for thesis",
+        "element type": "Actor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-2H2haQtC",
+      "attributes": {
+        "element type": "actor",
+        "titles of related stories": [
+          "Vittima della transizione green o delle autorità italiane?"
+        ],
+        "label": "Politicians"
+      }
+    },
+    {
+      "_id": "elem-2e60VWPV",
+      "attributes": {
+        "label": "Housing Market",
+        "description": "Creates barriers due to affordability and inaccessibility",
+        "energy": "High",
+        "time": "Long-term",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-2fudlVsx",
+      "attributes": {
+        "label": "background"
+      }
+    },
+    {
+      "_id": "elem-31BbC8QD",
+      "attributes": {
+        "label": "Pedestrian BUS routes",
+        "element type": "Action",
+        "level": [
+          "4 local",
+          "5 regional"
+        ]
+      }
+    },
+    {
+      "_id": "elem-3BMFYuhS",
+      "attributes": {
+        "label": "Union  and  ndustry  rules",
+        "element type": "Constructor",
+        "energy": "High",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-3I692uq3",
+      "attributes": {
+        "label": "Availability of \"third spaces\"",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-3kwdsOEG",
+      "attributes": {
+        "label": "Tourists - numbers",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-3sjx76m6",
+      "attributes": {
+        "label": "European  legislators",
+        "element type": "Actor",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-42UR0VHe",
+      "attributes": {
+        "label": "Teachers",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-4FLsGjrJ",
+      "attributes": {
+        "label": "Creative automation",
+        "description": "Use of AI in generating banners, texts, and even academic work with minimal oversight",
+        "energy": "Medium",
+        "time": "Short-term",
+        "titles of related stories": "Tekst regie; Hoe ChatGPT een 8 op de Universiteit Leiden haalde",
+        "element type": "action",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-4Fs9uVgK",
+      "attributes": {
+        "label": "Example",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-4LAUfKQf",
+      "attributes": {
+        "label": "Media b",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Peace Security Migration Work/Occupation"
+        ]
+      }
+    },
+    {
+      "_id": "elem-4Y3XGUCn",
+      "attributes": {
+        "label": "Learning  HOW  to learn  with AI",
+        "element type": "Action",
+        "description": "AI can enable both cognitive offloading and cognitive augmentation. How we learn to use AI may influence whether it reduces existing cognitive capabilities or expands our ability to learn, explore and connect knowledge.\nUnder what conditions does AI reduce human cognitive capabilities, and under what conditions does it expand them?\n\nHigh energy / long term ( Schools, science, work, continuing education, creativity, information literacy, and ultimately lifelong learning as a whole. That is why I see it as high energy, while implementing it on a systemic level will take time.)",
+        "time": "Medium-term",
+        "energy": "Low",
+        "level": [
+          "1 Individual"
+        ]
+      }
+    },
+    {
+      "_id": "elem-4jKmqILh",
+      "attributes": {
+        "label": "Direct civic engagement",
+        "description": "Individuals acting on societal challenges, such as planting trees or protesting",
+        "energy": "High",
+        "time": "Short-term",
+        "titles of related stories": "Local burocracy against local ecology; Protesting for a better city",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-4sL01GBy",
+      "attributes": {
+        "label": "Commercial  AI adoption",
+        "description": "Integration of AI in business processes such as sales automation and communications",
+        "energy": "High",
+        "time": "Short-term",
+        "titles of related stories": "Let AI do the work, \"If you hate it automate it!\"",
+        "element type": "Constructor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-4tS4Pw5Z",
+      "attributes": {
+        "label": "Make humans accountable for AI agents",
+        "element type": "Action",
+        "time": "Medium-term",
+        "energy": "Low",
+        "level": [
+          "6 national",
+          "7 EU"
+        ]
+      }
+    },
+    {
+      "_id": "elem-52wttbnf",
+      "attributes": {
+        "label": "Improve  digital  literacy",
+        "element type": "Action",
+        "level": [
+          "1 Individual",
+          "2 niche",
+          "3 organizational",
+          "4 local",
+          "5 regional",
+          "6 national"
+        ],
+        "time": "Medium-term",
+        "energy": "Low"
+      }
+    },
+    {
+      "_id": "elem-5OfB7L0M",
+      "attributes": {
+        "label": "AI as  replacement",
+        "element type": "Constraint",
+        "energy": "High",
+        "time": "Medium-term"
+      }
+    },
+    {
+      "_id": "elem-6lvAUgIH",
+      "attributes": {
+        "label": "AI as support",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-6tu0C2do",
+      "attributes": {
+        "label": "AI companies",
+        "element type": "Actor",
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-72YR0Y6a",
+      "attributes": {
+        "label": "Ethical  misuse in  education",
+        "description": "Copy-pasting ChatGPT answers for academic assignments",
+        "energy": "Medium",
+        "time": "Medium-term",
+        "titles of related stories": "Hoe ChatGPT een 8 op de Universiteit Leiden haalde",
+        "element type": "Constructor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-7AUtITek",
+      "attributes": {
+        "label": "Cynics who see no grounds for optimism, but who retain hope",
+        "element type": "Actor",
+        "energy": "Low",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-7Ac6xus6",
+      "attributes": {
+        "label": "Citizens (b)",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-7IIwmfH4",
+      "attributes": {
+        "label": "Workshops introducing complexity-informed methods",
+        "element type": "Constructor",
+        "energy": "Medium",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-7SYN27zr",
+      "attributes": {
+        "label": "Social contagion",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-7gsPomDb",
+      "attributes": {
+        "label": "MBA  programmes  built around  vacuous  platitudes",
+        "element type": "Constructor",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-7rINlj8D",
+      "attributes": {
+        "label": "Big tech",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-7wzwOEwX",
+      "attributes": {
+        "label": "Big tech",
+        "element type": "Constructor",
+        "energy": "High",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-84cLipJ1",
+      "attributes": {
+        "label": "Different  worldviews",
+        "element type": "constraint",
+        "description": "the challenge  of acting across different worldview emerges in several references\n\n“. . . cultures, beliefs, knowledge systems, methods of communication, local politics and social norms” ([Rose and Elbaaly, 2024, p. 1](zotero://select/library/items/96TT832W)) ([pdf](zotero://open-pdf/library/items/MEJ7E932?page=1&annotation=NMLPQTGM))"
+      }
+    },
+    {
+      "_id": "elem-8ND3rJFj",
+      "attributes": {
+        "label": "Mental load  of eco-choices",
+        "description": "Stress from balancing personal desires with environmental concerns",
+        "energy": "Medium",
+        "time": "Short-term",
+        "titles of related stories": "Vliegschaamte (?)",
+        "element type": "constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-8TiGhdcF",
+      "attributes": {
+        "label": "International consortiums (eg. EU, WHO, UN)",
+        "element type": "Actor",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-8cAtDkar",
+      "attributes": {
+        "label": "Flat Purchase Evaluation",
+        "description": "Decision not to buy due to neighborhood safety concerns",
+        "energy": "Medium",
+        "time": "Short-term",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-8oioAea3",
+      "attributes": {
+        "label": "Parents",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-8sNT82sw",
+      "attributes": {
+        "label": "Future Generations",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-8xKZCzDk",
+      "attributes": {
+        "label": "Ai Bubble",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-98FkS1k9",
+      "attributes": {
+        "label": "Insurance",
+        "element type": "Actor",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-9TjLly9d",
+      "attributes": {
+        "label": "Municipal referendum",
+        "element type": "Action",
+        "level": [
+          "4 local"
+        ]
+      }
+    },
+    {
+      "_id": "elem-9aWeDd4u",
+      "attributes": {
+        "label": "kids with unsupervisedaccess to social media",
+        "element type": "Actor",
+        "energy": "Medium",
+        "time": "Medium-term"
+      }
+    },
+    {
+      "_id": "elem-9t6LrTdX",
+      "attributes": {
+        "label": "new actor",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-A0fgQtqp",
+      "attributes": {
+        "label": "Create a space  for communication",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-AA6a7n8O",
+      "attributes": {
+        "label": "Ayni",
+        "element type": "constructor",
+        "description": "Cosnstructor of collectiveness\n\n“Ayni”—today for you, tomorrow for me to this day—is a common saying in many Latin American households.” ([Rose and Adler, 2024, p. 8](zotero://select/library/items/4IEG8WBJ)) ([pdf](zotero://open-pdf/library/items/4A6BENU7?page=8&annotation=7GJEPXDA))"
+      }
+    },
+    {
+      "_id": "elem-AGNygzLb",
+      "attributes": {
+        "label": "Protest  Letters",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Peace Security Migration Work/Occupation"
+        ]
+      }
+    },
+    {
+      "_id": "elem-AT8rG4YO",
+      "attributes": {
+        "label": "AI for  internal  communication",
+        "description": "Using AI to formulate delicate workplace communication",
+        "energy": "Low",
+        "time": "Short-term",
+        "titles of related stories": "Hulp bij sociaal ongemak",
+        "element type": "Constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-AZdzyJr4",
+      "attributes": {
+        "label": "Citizen protest",
+        "description": "Participating in protests to advocate for urban changes",
+        "energy": "High",
+        "time": "Short-term",
+        "titles of related stories": "Protesting for a better city",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-AorU7gvK",
+      "attributes": {
+        "label": "Telegram Group",
+        "description": "Coordination tool for tenant responses and actions",
+        "energy": "High",
+        "time": "Short-term",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-Av6Ohxw4",
+      "attributes": {
+        "label": "gen-ai video generating platforms",
+        "element type": "Constructor",
+        "energy": "Medium",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-B10tn88i",
+      "attributes": {
+        "label": "Lack  of AI policy",
+        "description": "Absence of clear public or institutional policies on AI's ethical usage",
+        "energy": "Medium",
+        "time": "Medium-term",
+        "titles of related stories": "AI helpt om zorg vorm te geven, maar kan ook 'hallucineren'; Kan ik ChatGPT echt vertrouwen?",
+        "element type": "Constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-BKKVT7kO",
+      "attributes": {
+        "label": "Impose content on MBA programs",
+        "element type": "Action",
+        "level": [
+          "3 organizational",
+          "6 national"
+        ]
+      }
+    },
+    {
+      "_id": "elem-Buyciykl",
+      "attributes": {
+        "label": "lack of moderated content for kids at youtube",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-BxY5wfMc",
+      "attributes": {
+        "label": "Big tech  companies",
+        "description": "Entities developing AI technologies with limited public oversight",
+        "energy": "High",
+        "time": "Medium-term",
+        "titles of related stories": "AI helpt om zorg vorm te geven, maar kan ook 'hallucineren'; Let AI do the work, \"If you hate it automate it!\"",
+        "element type": "Actor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-C3g4sb7L",
+      "attributes": {
+        "label": "Choices of young people",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-C94Kugym",
+      "attributes": {
+        "label": "Push & Pull Effect (Damned if you Do &Don't",
+        "element type": "Action",
+        "level": [
+          "1 Individual"
+        ]
+      }
+    },
+    {
+      "_id": "elem-CMj4fCl9",
+      "attributes": {
+        "label": "AI in therapy access",
+        "description": "AI's role in suggesting therapy paths or assisting with healthcare navigation",
+        "energy": "Medium",
+        "time": "Short-term",
+        "titles of related stories": "Hulp van ChatGPT voor vinden van psycholoog",
+        "element type": "Constructor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-CotUiAy5",
+      "attributes": {
+        "label": "addictive effect  of social media  and ai slops",
+        "element type": "Constraint",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-CtLLlfHA",
+      "attributes": {
+        "label": "Public transport systems",
+        "description": "Infrastructure and services enabling regional mobility",
+        "energy": "Medium",
+        "time": "Ongoing",
+        "titles of related stories": "Common transports user; Public transport Verbania",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-CugpkGoQ",
+      "attributes": {
+        "label": "jggfhj"
+      }
+    },
+    {
+      "_id": "elem-DADmIdjc",
+      "attributes": {
+        "label": "Algoritmic  bias",
+        "description": "AI outputs reflect dominant narratives and miss uncommon perspectives",
+        "energy": "Low",
+        "time": "Short-term",
+        "titles of related stories": "Kan ik ChatGPT echt vertrouwen?",
+        "element type": "Constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-DM2LJ6nm",
+      "attributes": {
+        "label": "Digital  experimentation",
+        "description": "Using AI creatively for avatars, banners, and storytelling",
+        "energy": "Low",
+        "time": "Short-term",
+        "titles of related stories": "Action Figure; Professionele banners met ai",
+        "element type": "Constraint",
+        "author": "LLM",
+        "level": [
+          "6 national",
+          "7 EU"
+        ]
+      }
+    },
+    {
+      "_id": "elem-DMUzO83V",
+      "attributes": {
+        "label": "Communicate about analysis results",
+        "element type": "Action",
+        "level": [
+          "4 local",
+          "5 regional",
+          "6 national",
+          "7 EU"
+        ]
+      }
+    },
+    {
+      "_id": "elem-DSKAeJOD",
+      "attributes": {
+        "label": "Neighbourhood",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-DrHhoNyY",
+      "attributes": {
+        "label": "CC Technologies",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-ECmvjUE6",
+      "attributes": {
+        "label": "Privacy  legislation  enforcement",
+        "element type": "Action",
+        "level": [
+          "6 national",
+          "7 EU"
+        ],
+        "time": "Long-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-EI3jqfU5",
+      "attributes": {
+        "label": "Laws on home ownership",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-Ex3BwpvX",
+      "attributes": {
+        "label": "spread a small report on fuel consumption as speed increases",
+        "element type": "Action"
+      }
+    },
+    {
+      "_id": "elem-FBRNr7iU",
+      "attributes": {
+        "label": "EU Policymakers",
+        "description": "Set climate goals; communication and clarity vary",
+        "energy": "Medium",
+        "time": "Long-term",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-FHHh2ctG",
+      "attributes": {
+        "label": "Refugee language teachers",
+        "description": "Refugees providing language education in informal community settings",
+        "energy": "Medium",
+        "time": "Ongoing",
+        "titles of related stories": "Learning Spanish from Refugees",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-FumKewdG",
+      "attributes": {
+        "label": "Prejudice",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-HrSbnkj0",
+      "attributes": {
+        "label": "Enforce Traceability of AI actions",
+        "element type": "Action",
+        "time": "Medium-term",
+        "energy": "Low",
+        "level": [
+          "6 national",
+          "7 EU"
+        ]
+      }
+    },
+    {
+      "_id": "elem-I0FaaaM1",
+      "attributes": {
+        "label": "Car sellers:",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-I2XXFk5y",
+      "attributes": {
+        "label": "share doubts  about ai generated  videos in the media (??)",
+        "element type": "Action",
+        "level": [
+          "1 Individual"
+        ],
+        "energy": "Low",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-ISNAqEoW",
+      "attributes": {
+        "label": "Feeling of  exclusion",
+        "element type": "constraint",
+        "titles of related stories": [
+          "Woking ourselves to death"
+        ]
+      }
+    },
+    {
+      "_id": "elem-IvJGV3IG",
+      "attributes": {
+        "label": "Carbon Credit & Trading Schemes",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-J2pWS6Ud",
+      "attributes": {
+        "label": "ease  of  use",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Low"
+      }
+    },
+    {
+      "_id": "elem-JDYfH9nG",
+      "attributes": {
+        "label": "Carbon tax",
+        "element type": "constructor",
+        "description": "A global carbon tax would generate incentive to take action in Carbon capture"
+      }
+    },
+    {
+      "_id": "elem-JOocFXqJ",
+      "attributes": {
+        "label": "Limited  public space",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-JaKEzzee",
+      "attributes": {
+        "label": "Policeman as a  constructor",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-JrjIgDNM",
+      "attributes": {
+        "label": "Oil & Gas companies",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-K4GImhlA",
+      "attributes": {
+        "label": "Start-ups,  new technologies",
+        "element type": "Constructor",
+        "energy": "Low",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-KLTMIhaT",
+      "attributes": {
+        "label": "Regulation:National speed limit",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-KMV0cPG7",
+      "attributes": {
+        "label": "Climate  policy b",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Peace Security Migration Work/Occupation"
+        ]
+      }
+    },
+    {
+      "_id": "elem-LGYiZI5N",
+      "attributes": {
+        "label": "Regulators  and  lawmakers",
+        "description": "Authorities responsible for overseeing and guiding the ethical use of AI",
+        "energy": "High",
+        "time": "Short-term",
+        "titles of related stories": "Kan ik ChatGPT echt vertrouwen?; AI en de verdwijnende stemmen",
+        "element type": "Actor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-LJRYgtrG",
+      "attributes": {
+        "label": "A new actor",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-LJwUWXxD",
+      "attributes": {
+        "label": "Policymakers",
+        "element type": "actor",
+        "titles of related stories": [
+          "Vittima della transizione green o delle autorità italiane?"
+        ]
+      }
+    },
+    {
+      "_id": "elem-LZWrcMFE",
+      "attributes": {
+        "label": "Creators  and  artists",
+        "element type": "Actor",
+        "energy": "High",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-LmUeFpYZ",
+      "attributes": {
+        "label": "Emissions Monitoring & Inspection both Landbased, Geospatial",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-M0FxKFvG",
+      "attributes": {
+        "label": "Attending Energy Conferences",
+        "description": "Gathered knowledge on climate policy and subsidies",
+        "energy": "Low",
+        "time": "Short-term",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-M3uqOLtY",
+      "attributes": {
+        "label": "Meaning Crisis",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-MMKvZcza",
+      "attributes": {
+        "label": "Municipal referendum",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-MQsE7HXh",
+      "attributes": {
+        "label": "Climate  activists",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Health and Wellbeing"
+        ]
+      }
+    },
+    {
+      "_id": "elem-MRJ3OIzc",
+      "attributes": {
+        "label": "Clone Dave Snowden",
+        "element type": "Action",
+        "level": [
+          "8 global",
+          "9 meta"
+        ],
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-MVSPrGWk",
+      "attributes": {
+        "label": "Tenant regulations",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-N0Q383Nx",
+      "attributes": {
+        "label": "Public misperceptions",
+        "description": "Widespread stereotypes or false beliefs affecting public sentiment",
+        "energy": "High",
+        "time": "Medium-term",
+        "titles of related stories": "Les préjugés sur les aides d'Etat pour les étrangers; Concern about workplace loss",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-NXWMwm67",
+      "attributes": {
+        "label": "background"
+      }
+    },
+    {
+      "_id": "elem-NY7Kuih6",
+      "attributes": {
+        "label": "International  Humanitarian  Organisations",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-Nt2YBIwz",
+      "attributes": {
+        "label": "EU",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-O17SbpMe",
+      "attributes": {
+        "label": "Policy advocacy",
+        "description": "Raising awareness and advocating for inclusive tech and housing policy",
+        "energy": "High",
+        "time": "Ongoing",
+        "titles of related stories": "Populism all around me, not just far away anymore; Sexism and play down the voice of women",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-OJ82IBjd",
+      "attributes": {
+        "label": "Marking of GenAI outputs",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-OJiRsfnh",
+      "attributes": {
+        "label": "Lack of knowledge about how tech works",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-Ov15erWb",
+      "attributes": {
+        "label": "Infringement  of  copyright",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Low"
+      }
+    },
+    {
+      "_id": "elem-OvKW16Hj",
+      "attributes": {
+        "label": "Localization",
+        "description": "“According to the European Union, in the humanitarian sector, localisation means empowering local responders in affected countries to lead and deliver humanitarian aid. It aims at strengthening the capacity and resources of local organisations to respond to crises and promote long-term sustainability” ([Rose and Elbaaly, 2024, p. 1](zotero://select/groups/6382413/items/PF4PER3G)) ([pdf](zotero://open-pdf/groups/6382413/items/PFYERPYI?page=1&annotation=LYXYV2VW))",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-P1ILrPzb",
+      "attributes": {
+        "label": "Build a  pan-European  movement",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ]
+      }
+    },
+    {
+      "_id": "elem-P89LoNc8",
+      "attributes": {
+        "label": "Neighborhood Meetings",
+        "description": "Platform for discussing local developments and concerns",
+        "energy": "Medium",
+        "time": "Medium",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-PoencBTQ",
+      "attributes": {
+        "label": "AI slop",
+        "element type": "Constraint",
+        "time": "Long-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-Q63AMtVR",
+      "attributes": {
+        "label": "Me",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Peace Security Migration Work/Occupation"
+        ]
+      }
+    },
+    {
+      "_id": "elem-Q7zACJ4r",
+      "attributes": {
+        "label": "Permit System",
+        "description": "Requires formal objection and slow resolution process",
+        "energy": "Medium",
+        "time": "Medium",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-QAequ3H6",
+      "attributes": {
+        "label": "Creative  professionals",
+        "description": "People in content, journalism, and design who feel their roles are being devalued by AI",
+        "energy": "High",
+        "time": "Medium-term",
+        "titles of related stories": "AI en creatieve makers: hebben we nog zin??",
+        "element type": "Actor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-QFTwwDkl",
+      "attributes": {
+        "label": "Politicians b",
+        "element type": "actor",
+        "titles of related stories": [
+          "Vittima della transizione green o delle autorità italiane?",
+          "SECTION : Mobility and transport"
+        ]
+      }
+    },
+    {
+      "_id": "elem-QJpmdqNX",
+      "attributes": {
+        "label": "Regional  Government",
+        "titles of related stories": [
+          "Vittima della transizione green o delle autorità italiane?"
+        ],
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-QQfFpDyh",
+      "attributes": {
+        "label": "Storytelling and sharing experiences",
+        "description": "Using personal stories to influence understanding and policy",
+        "energy": "Medium",
+        "time": "Ongoing",
+        "titles of related stories": "Every vote counts; Feeling our ideas aren't heard",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-QfpELheL",
+      "attributes": {
+        "label": "Local politicians",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-Ql3Q83S6",
+      "attributes": {
+        "label": "Mobilizing  public  pressure",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-R5EgJGZt",
+      "attributes": {
+        "label": "Trust in AI",
+        "description": "Public perception and reliability of AI systems used for sensitive decisions",
+        "energy": "Medium",
+        "time": "Long-term",
+        "titles of related stories": "Kan ik ChatGPT echt vertrouwen?; Hulp van ChatGPT voor vinden van psycholoog",
+        "element type": "Constructor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-RFiNRQ1V",
+      "attributes": {
+        "label": "AI expands  human  cognitive  capacity.",
+        "element type": "Constraint",
+        "description": "1. During a Greek-language lecture on the Asia Minor Catastrophe, the author used AI to translate, understand the history, and discover unexpected cultural connections (food, music, cultural mixing).\n2. Like a Polynesian navigator following clouds on the horizon, AI lets the author — and scientists — cross disciplinary boundaries and find knowledge they weren't even looking for.\n3. AI could reconnect the ever-more-specialized \"drawers\" of knowledge, potentially rivaling fire, the wheel, or the printing press in significance — which is exactly why we must engage with it seriously.",
+        "titles of related stories": [
+          "A European Evening with GptSol"
+        ],
+        "time": "Medium-term",
+        "energy": "Low"
+      }
+    },
+    {
+      "_id": "elem-RQDBnmfx",
+      "attributes": {
+        "label": "CCS cost",
+        "description": "What is the current cost off ccs",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-RWm4dznc",
+      "attributes": {
+        "label": "Military use",
+        "description": "Use of AI for lethal actions",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-Ra7J1wxg",
+      "attributes": {
+        "label": "Political actions",
+        "element type": "Action",
+        "level": [
+          "1 Individual",
+          "2 niche"
+        ],
+        "time": "Long-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-RpngOUmU",
+      "attributes": {
+        "label": "Strengthening  communities",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Health and Wellbeing"
+        ]
+      }
+    },
+    {
+      "_id": "elem-RvR2sesb",
+      "attributes": {
+        "label": "People who  changed  their behavior",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Health and Wellbeing"
+        ]
+      }
+    },
+    {
+      "_id": "elem-S9zBoZ7V",
+      "attributes": {
+        "label": "Flexibility of rules and laws",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-SEqvAhTk",
+      "attributes": {
+        "label": "AI  orchestration",
+        "description": "Innovative role of 'curating' AI-generated narratives for meaningful work",
+        "energy": "High",
+        "time": "Short-term",
+        "titles of related stories": "Towards a new job description: A conductor of Narratives",
+        "element type": "Constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-SHRljgRF",
+      "attributes": {
+        "label": "White collar workers",
+        "element type": "Actor",
+        "energy": "High",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-SQrrxQi6",
+      "attributes": {
+        "element type": "actor",
+        "label": "Actor  template",
+        "description": "Actors are any person or object capable of acting with intelligence and intention. This can include individuals, aspects of individuals (such as roles and identities), as well as collectives (such as a team or an organization)."
+      }
+    },
+    {
+      "_id": "elem-ShPK6To5",
+      "attributes": {
+        "label": "Community Activists & Advocates",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-Srix1cOb",
+      "attributes": {
+        "label": "Generative  AI tools",
+        "description": "Systems like ChatGPT and Midjourney used in academic, creative, and professional contexts",
+        "energy": "Medium",
+        "time": "Short-term",
+        "titles of related stories": "Help of Chatgpt for thesis; Professionele banners met ai; Action Figure",
+        "element type": "Constructor",
+        "author": "LLM",
+        "level": [
+          "1 Individual"
+        ]
+      }
+    },
+    {
+      "_id": "elem-Svp1gULv",
+      "attributes": {
+        "label": "Participatory  Research",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-T80ViTvA",
+      "attributes": {
+        "label": "test",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-T8Zq832a",
+      "attributes": {
+        "label": "Available energy and consumption",
+        "element type": "Constraint",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-TGjyZ27V",
+      "attributes": {
+        "label": "Constructor  template",
+        "element type": "constructor",
+        "description": "Constructors (stemming from the theory of constructors) produce elements of the system that are coherent and reproducible, without surprises (routine).\nFor example, a doctoral school as a producer of Ph.D. graduates."
+      }
+    },
+    {
+      "_id": "elem-TGq7GOsM",
+      "attributes": {
+        "label": "Hosting Round Table",
+        "description": "Led to concrete local initiatives",
+        "energy": "High",
+        "time": "Medium",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-THBJJoa6",
+      "attributes": {
+        "label": "Road Safety & Inspection",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-TcniXJCr",
+      "attributes": {
+        "label": ""
+      }
+    },
+    {
+      "_id": "elem-TvRJe85l",
+      "attributes": {
+        "label": "Social control  through AI",
+        "element type": "Constraint",
+        "energy": "Medium",
+        "time": "Medium-term"
+      }
+    },
+    {
+      "_id": "elem-U28D3Vs7",
+      "attributes": {
+        "label": "Tech Bros trying to automate money making",
+        "element type": "Actor",
+        "energy": "High",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-U4anTlbT",
+      "attributes": {
+        "label": "Funding body  and regulator  expectations  of VMOST  strategies",
+        "element type": "Constraint",
+        "energy": "High",
+        "time": "Medium-term"
+      }
+    },
+    {
+      "_id": "elem-UCmKTu5X",
+      "attributes": {
+        "label": "Climate  policy",
+        "element type": "constraint",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-UO72GI2h",
+      "attributes": {
+        "label": "Business",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-UaxOGPVf",
+      "attributes": {
+        "label": "Doom Narratives",
+        "element type": "Actor",
+        "description": "Can we shift the narratives?",
+        "author": "Greg",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-UhbOAWPx",
+      "attributes": {
+        "label": "Regulation: National speed limit",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-VDtg9Fwd",
+      "attributes": {
+        "label": "Lack of control over your own data",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-VM5wteg7",
+      "attributes": {
+        "label": "Lobbyism",
+        "element type": "action",
+        "description": "Greenpeace  German Watch",
+        "titles of related stories": [
+          "SECTION : Peace Security Migration Work/Occupation"
+        ]
+      }
+    },
+    {
+      "_id": "elem-VUY0GqvW",
+      "attributes": {
+        "label": "Training on what  reliable AI  entails",
+        "element type": "Action",
+        "level": [
+          "1 Individual",
+          "2 niche",
+          "3 organizational",
+          "4 local"
+        ],
+        "time": "Medium-term",
+        "energy": "Low"
+      }
+    },
+    {
+      "_id": "elem-VYsL5mBB",
+      "attributes": {
+        "label": "AI capabilities",
+        "element type": "Constraint",
+        "energy": "Low",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-WWVDrb5R",
+      "attributes": {
+        "label": "Education",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-Wk1MZsoa",
+      "attributes": {
+        "label": "myAction",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-X5HXZdWD",
+      "attributes": {
+        "label": "social media platforms (youtube, tiktok, instagram)",
+        "element type": "Actor",
+        "energy": "Medium",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-XHmm8CYm",
+      "attributes": {
+        "label": "Police",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-XLpmCf6L",
+      "attributes": {
+        "label": "Government",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-XP72UypO",
+      "attributes": {
+        "label": "Climate  choice  conflict",
+        "description": "Personal stress over travel decisions due to environmental impact concerns",
+        "energy": "Medium",
+        "time": "Medium-term",
+        "titles of related stories": "Vliegschaamte (?)",
+        "element type": "Constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-XPyg0lKn",
+      "attributes": {
+        "label": "Local community events",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-Xoijw8OZ",
+      "attributes": {
+        "label": "Climate  Burgomasters",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ],
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-XqMNHAgG",
+      "attributes": {
+        "label": "Consumer habits",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-YMI4QmI3",
+      "attributes": {
+        "label": "Municipality",
+        "description": "Bureaucratic delays affecting basic services like parking",
+        "energy": "Medium",
+        "time": "Medium",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-YMfDF6Ia",
+      "attributes": {
+        "label": "Read data  agreements",
+        "element type": "Action",
+        "level": [
+          "1 Individual"
+        ],
+        "energy": "Low",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-YgrMY82W",
+      "attributes": {
+        "label": "Sustainibility  committees",
+        "element type": "action",
+        "description": "## Stories\n*\nAs part of the Parents' Association at my son's school, I initiated a sustainability committee complete with guiding vision to ensure that the PA's activities were considering the bigger environmental picture and also with the hope that it would make its way into the wider school culture which is somewhat lacking in this regard. Some of the other parents on the committee pushed back with concerns that this was too political a subject. I was very surprised at this reaction as I consider the health of the planet as foundational to all human wellbeing and activity.\n*"
+      }
+    },
+    {
+      "_id": "elem-YmyjUKNN",
+      "attributes": {
+        "label": "Explain  \"what's in  it for me\"",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Health and Wellbeing"
+        ]
+      }
+    },
+    {
+      "_id": "elem-Z0LHtTNA",
+      "attributes": {
+        "label": "Fragmented democratic systems",
+        "description": "Inconsistent voting rules and access across EU countries",
+        "energy": "High",
+        "time": "Medium-term",
+        "titles of related stories": "Inconsistent European Democracy; Volt Europa, does it really exist?",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-Zv3VsPKj",
+      "attributes": {
+        "label": "Diesel Car  drivers",
+        "element type": "actor",
+        "titles of related stories": [
+          "Vittima della transizione green o delle autorità italiane?"
+        ]
+      }
+    },
+    {
+      "_id": "elem-Zvw3JS34",
+      "attributes": {
+        "label": "Intermediaries",
+        "element type": "constructor",
+        "description": "Many processe that need to link global and local level have to go throuh intemediaries  While the general concept of intermadiary can be described as a constructir, the actual intermediaries actants on the field are mor like actors.\nExample\nHumanitarian aid         >>>  \nDemocratic process   >>> Parties\n\nA key path for innovative politics would be to  address \"disintermediation\" without  relying o a populist discourse"
+      }
+    },
+    {
+      "_id": "elem-a6hNjMiz",
+      "attributes": {
+        "label": "Law  making process",
+        "element type": "Constructor",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-a7y5nXmP",
+      "attributes": {
+        "label": "Friends",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-aooeDXs6",
+      "attributes": {
+        "label": "Building Management",
+        "description": "Uncommunicative during essential service outages",
+        "energy": "Medium",
+        "time": "Short-term",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-b6lbRnru",
+      "attributes": {
+        "label": "Building availability",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-b6xeuvHv",
+      "attributes": {
+        "label": "European tech",
+        "element type": "Actor",
+        "energy": "Medium",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-b9iSvCdc",
+      "attributes": {
+        "label": "AI literacy",
+        "description": "Users' understanding of how to effectively and ethically use AI tools",
+        "energy": "High",
+        "time": "Medium-term",
+        "titles of related stories": "Help of Chatgpt for thesis; Hulp bij diagnoses",
+        "element type": "Constraint",
+        "priority": "Low",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-bMu3avkO",
+      "attributes": {
+        "label": "Healthcare system",
+        "description": "Institutional structure enabling diagnosis and treatment",
+        "energy": "High",
+        "time": "Long-term",
+        "titles of related stories": "Why I love healthcare insurance & healthtech innovation",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-bUPn7tfu",
+      "attributes": {
+        "label": "Educational institutions",
+        "description": "Schools and universities shaping access and inclusion",
+        "energy": "Medium",
+        "time": "Long-term",
+        "titles of related stories": "Le cauchemar; Unacceptable justification of my teacher for my oral marks",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-bUffRnRF",
+      "attributes": {
+        "label": "Ubuntu",
+        "element type": "constructor",
+        "description": "“African philosophy of Ubuntu—I am because we are—encompasses concepts of oneness and mutual aid as distinct from charity and philanthropy, providing alternative paradigms” ([Rose and Adler, 2024, p. 8](zotero://select/library/items/4IEG8WBJ)) ([pdf](zotero://open-pdf/library/items/4A6BENU7?page=8&annotation=WRTDQGRM))"
+      }
+    },
+    {
+      "_id": "elem-bgY2XmTA",
+      "attributes": {
+        "label": "Volunteering in ecological restoration",
+        "description": "Engagement in unpaid environmental projects",
+        "energy": "Medium",
+        "time": "Ongoing",
+        "titles of related stories": "Systems / behaviour change for nature restoration at scale",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-cLwECuAi",
+      "attributes": {
+        "label": "Urban planning policies",
+        "description": "Policies shaping housing and infrastructure developments",
+        "energy": "Medium",
+        "time": "Long-term",
+        "titles of related stories": "NIMBY always wins, apparantly…; Am I gentry?",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-cUMxFxZf",
+      "attributes": {
+        "label": "Local Government",
+        "description": "Often slow or unresponsive to resident concerns",
+        "energy": "Medium",
+        "time": "Long-term",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-cniGWyV5",
+      "attributes": {
+        "label": "Political  polarizations",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-dMbJWzVu",
+      "attributes": {
+        "label": "Administrative burden",
+        "description": "Complex regulations and paperwork when moving across EU countries",
+        "energy": "High",
+        "time": "Medium-term",
+        "titles of related stories": "The maze of cross–european public systems; Study abroad is an administrative conundrum",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-dTWRzTOQ",
+      "attributes": {
+        "label": "Individual taking  action for their own  work",
+        "element type": "Action",
+        "level": [
+          "1 Individual"
+        ],
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-dTlnm0ot",
+      "attributes": {
+        "label": "Actor",
+        "element type": "actor",
+        "description": ""
+      }
+    },
+    {
+      "_id": "elem-deo4Xo5F",
+      "attributes": {
+        "label": "Parking Regulations",
+        "description": "Garden designated as mandatory parking space",
+        "energy": "Low",
+        "time": "Long-term",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-ebrYlsdb",
+      "attributes": {
+        "label": "Education  System",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-emSwMaKu",
+      "attributes": {
+        "label": "Malevolent state acctors",
+        "element type": "Actor",
+        "time": "Long-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-fLTZZHAv",
+      "attributes": {
+        "label": "Waiting lists for mental health",
+        "description": "People unable to access timely psychological care due to excessive wait times",
+        "energy": "High",
+        "time": "Long-term",
+        "titles of related stories": "Life & death; Unfair Access to psychological treatment",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-fXBKAjeV",
+      "attributes": {
+        "label": "EV test  Funding",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ],
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-fflvhkjP",
+      "attributes": {
+        "label": "Data source",
+        "element type": "Action",
+        "description": "Verifiable, transparent data sources",
+        "time": "Medium-term",
+        "energy": "Low",
+        "level": [
+          "9 meta"
+        ]
+      }
+    },
+    {
+      "_id": "elem-g5uEhppR",
+      "attributes": {
+        "label": "National  governments",
+        "element type": "Constructor",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-g6hDygVE",
+      "attributes": {
+        "label": "Technology always  being ahead  of legislation",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-gCchlqTO",
+      "attributes": {
+        "label": "Waste  management",
+        "description": "## Stories\n*Since a few month the city of Paris has set up collectors for vegetable waste. They are not very common yet and there is none in the immediate vicinity of our apartment. So we now have the habit to bring our little bag of vegetable waste around when we go shopping or we visit friends and family and we know we will pass by a collector. It's not a big deal and we are happy that things are moving.\n*",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-gOlIKetl",
+      "attributes": {
+        "label": "Federalized  politics",
+        "element type": "constraint",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-gVR6RAVu",
+      "attributes": {
+        "label": "Journalists",
+        "element type": "Actor",
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-gaiwPvKz",
+      "attributes": {
+        "label": "Promote local  car sharing  possibilities",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-h0TaXeeu",
+      "attributes": {
+        "label": "Reduced user  experience of big tech  alternatives",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-h2hVUzLn",
+      "attributes": {
+        "label": "Legislate  for  Open Source",
+        "element type": "Action",
+        "level": [
+          "6 national"
+        ],
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-h5o9elVz",
+      "attributes": {
+        "label": "bla bla",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-hHLO9ydH",
+      "attributes": {
+        "label": "kk"
+      }
+    },
+    {
+      "_id": "elem-iAOVTvwF",
+      "attributes": {
+        "label": "International  local  services",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-iX5gcTqm",
+      "attributes": {
+        "label": "Shop  owners",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-iwISyeZl",
+      "attributes": {
+        "label": "Local  Government",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ],
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-iwUV3SrG",
+      "attributes": {
+        "label": "Energy  Supplier  (Local)",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ],
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-jGyIk8CH",
+      "attributes": {
+        "label": "Lectures Panel  Discussions",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-jKqbboQ8",
+      "attributes": {
+        "label": "Mental Health System",
+        "description": "Unable to provide timely support, leading to crisis",
+        "energy": "High",
+        "time": "Short-term",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-jM3pVcXT",
+      "attributes": {
+        "label": "Housing Availability",
+        "description": "Affordable housing is not accessible to young people",
+        "energy": "High",
+        "time": "Long-term",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-jSUUz6Ya",
+      "attributes": {
+        "label": "political  influencers",
+        "element type": "Actor",
+        "energy": "Low",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-jVrHZvFR",
+      "attributes": {
+        "label": "Local civil servants",
+        "description": "Individuals implementing local policies and responding to citizens' needs",
+        "energy": "Medium",
+        "time": "Ongoing",
+        "titles of related stories": "Près des citoyens",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-jfmaFjup",
+      "attributes": {
+        "label": "Create a local  facebook group",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-jgbJOv55",
+      "attributes": {
+        "label": "Round Table Dialogues",
+        "description": "Create momentum and agency through discussion",
+        "energy": "High",
+        "time": "Medium",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-jly2EYtl",
+      "attributes": {
+        "label": "."
+      }
+    },
+    {
+      "_id": "elem-jwdevrlw",
+      "attributes": {
+        "label": "Scammers",
+        "element type": "Actor",
+        "energy": "Low",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-kNzwau4S",
+      "attributes": {
+        "label": "Attending Energy Conferences bis",
+        "description": "Gathered knowledge on climate policy and subsidies",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-kUVCKwf9",
+      "attributes": {
+        "label": "Water supply",
+        "element type": "Constraint",
+        "description": "Data Centers  adn AI are major user of water",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-kWWAqwK0",
+      "attributes": {
+        "label": "Building Gas Outage",
+        "description": "No gas for 3 weeks, no compensation offered",
+        "energy": "Medium",
+        "time": "Short-term",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-ksGqeeZ4",
+      "attributes": {
+        "label": "Parking availability and limitations",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-kt5dmOuo",
+      "attributes": {
+        "label": "Lobby",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ]
+      }
+    },
+    {
+      "_id": "elem-l3rMtH54",
+      "attributes": {
+        "label": "Subsidies",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-l3usK9eQ",
+      "attributes": {
+        "label": "Industrial  deployment",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-lAHPAxjG",
+      "attributes": {
+        "label": "Raising  Awareness",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-lMjQQ4n7",
+      "attributes": {
+        "label": "social media algorythms which recommend ai-slope content",
+        "element type": "Constructor",
+        "energy": "Low",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-lnp5CFJw",
+      "attributes": {
+        "label": "Policeman",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-mOo8tZBP",
+      "attributes": {
+        "label": "Regional  legislation",
+        "element type": "constraint",
+        "titles of related stories": [
+          "Vittima della transizione green o delle autorità italiane?"
+        ]
+      }
+    },
+    {
+      "_id": "elem-mVczF3zA",
+      "attributes": {
+        "label": "Personal  AI  applications",
+        "description": "Individual-level AI use for privacy, emotion, and health-related inquiries",
+        "energy": "Medium",
+        "time": "Short-term",
+        "titles of related stories": "Hulp van ChatGPT voor vinden van psycholoog; Hulp bij sociaal ongemak",
+        "element type": "Constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-nA3PNzAc",
+      "attributes": {
+        "label": "Interregnum",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-nJij097X",
+      "attributes": {
+        "description": "People who believe we are doomed because of AI",
+        "element type": "Actor",
+        "label": "Doomers",
+        "author": "Mario",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-ni7HqbdH",
+      "attributes": {
+        "label": "Habit  /  Routine",
+        "element type": "constraint",
+        "titles of related stories": [
+          "SECTION : Health and Wellbeing"
+        ]
+      }
+    },
+    {
+      "_id": "elem-noO6Z3P7",
+      "attributes": {
+        "label": "roads and sidewalks",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-nqp6IAjz",
+      "attributes": {
+        "label": "Lobby for data   transparency  by design",
+        "element type": "Action",
+        "level": [
+          "3 organizational"
+        ],
+        "time": "Long-term",
+        "energy": "Low"
+      }
+    },
+    {
+      "_id": "elem-o1iyftc5",
+      "attributes": {
+        "label": "Role  Template",
+        "element type": "role",
+        "description": "Roles are a functional addition (borrowed from sociocracy) to identify actants who are  part of our organiztion/team. Actions can be assigned to  roles to define who is expected to follow up on something"
+      }
+    },
+    {
+      "_id": "elem-oQjjAiXN",
+      "attributes": {
+        "label": "Policy  vacuum",
+        "description": "Insufficient AI governance leading to inconsistent practices",
+        "energy": "High",
+        "time": "Long-term",
+        "titles of related stories": "Let AI do the work, \"If you hate it automate it!\"; AI helpt om zorg vorm te geven, maar kan ook 'hallucineren'",
+        "element type": "Constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-oTdW5XD0",
+      "attributes": {
+        "label": "element",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-oYRh54xO",
+      "attributes": {
+        "label": "Real Estate Agents",
+        "description": "Provide incomplete info about legal requirements",
+        "energy": "Low",
+        "time": "Long-term",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-odkvopW2",
+      "attributes": {
+        "label": "Volunteers",
+        "description": "Community members contributing time to social or ecological projects",
+        "energy": "Medium",
+        "time": "Ongoing",
+        "titles of related stories": "Systems / behaviour change for nature restoration at scale; Learning Spanish from Refugees",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-ofO1ryRb",
+      "attributes": {
+        "label": "Activists",
+        "element type": "actor",
+        "titles of related stories": "Woking ourselves to death"
+      }
+    },
+    {
+      "_id": "elem-opkXAp18",
+      "attributes": {
+        "label": "Bad AI advice",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-oqwFSeZ6",
+      "attributes": {
+        "label": "doubts about   impact  effectiveness",
+        "element type": "constraint",
+        "titles of related stories": [
+          "SECTION : Health and Wellbeing"
+        ]
+      }
+    },
+    {
+      "_id": "elem-ovRWERuD",
+      "attributes": {
+        "label": "Unregulated  AI applications",
+        "description": "Concerns about unregulated and opaque use of AI in publishing and healthcare",
+        "energy": "Medium",
+        "time": "Medium-term",
+        "titles of related stories": "AI en de verdwijnende stemmen; AI helpt om zorg vorm te geven, maar kan ook 'hallucineren'",
+        "element type": "Constraint",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-ozO6xJWz",
+      "attributes": {
+        "label": "background",
+        "author": "",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-p1WzAf0W",
+      "attributes": {
+        "element type": "constraint",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ],
+        "label": "Lack of  political  ambition"
+      }
+    },
+    {
+      "_id": "elem-pQsxNOW7",
+      "attributes": {
+        "label": "Information",
+        "element type": "constraint",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ]
+      }
+    },
+    {
+      "_id": "elem-pm8HEisY",
+      "attributes": {
+        "label": "Finances",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Health and Wellbeing"
+        ]
+      }
+    },
+    {
+      "_id": "elem-pyGdm7Tn",
+      "attributes": {
+        "label": "Objection Filing",
+        "description": "Formally disputed municipality decision on parking",
+        "energy": "Medium",
+        "time": "Short-term",
+        "element type": "action"
+      }
+    },
+    {
+      "_id": "elem-q02NmbAb",
+      "attributes": {
+        "label": "Consumer / user",
+        "element type": "Actor",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-qFQtH2SS",
+      "attributes": {
+        "label": "Commons",
+        "element type": "constructor",
+        "description": "Commons as a constructor  for innovative ways to live together"
+      }
+    },
+    {
+      "_id": "elem-qGPjz7uP",
+      "attributes": {
+        "label": "Politicians!*"
+      }
+    },
+    {
+      "_id": "elem-qL7rNDHt",
+      "attributes": {
+        "label": "Health profesionals",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-qwoUPlPD",
+      "attributes": {
+        "label": "Showing  Appreciation",
+        "element type": "action",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-r8mDlb74",
+      "attributes": {
+        "label": "Enegry consuption",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-rFMI2Tvh",
+      "attributes": {
+        "label": "Require more  transparency on  AI impacts on the environment",
+        "element type": "Action",
+        "description": "Different models have largely different impacts but the informatin is not readily available",
+        "level": [
+          "6 national",
+          "7 EU",
+          "8 global"
+        ],
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-rGtLtgAv",
+      "attributes": {
+        "label": "Political  parties",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-ra3dboLM",
+      "attributes": {
+        "label": "Leave  big  tech",
+        "element type": "Action",
+        "level": [
+          "1 Individual",
+          "2 niche",
+          "3 organizational",
+          "4 local"
+        ],
+        "description": "Some groups are active it promoting different use of AI",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-rfQbDzga",
+      "attributes": {
+        "label": "Public  Actions",
+        "element type": "action",
+        "description": "Demonstrations",
+        "titles of related stories": [
+          "SECTION : Peace Security Migration Work/Occupation"
+        ]
+      }
+    },
+    {
+      "_id": "elem-rpGAVnff",
+      "attributes": {
+        "label": "Perceptions of value",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-rw6Pjpmo",
+      "attributes": {
+        "label": "Corporations",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-snDpnC4i",
+      "attributes": {
+        "label": "Art",
+        "element type": "constructor",
+        "description": "Art is entered as a constructor of Inspiration",
+        "image": "https://s2.qwant.com/thumbr/474x407/5/3/b46bafedaad39037349531fba88b2fb0fb35c2f887e8ff4b3f7711fdcb078d/th.jpg?u=https%3A%2F%2Ftse.mm.bing.net%2Fth%3Fid%3DOIP.JnyW-U-YDqnduvPITZZmoQHaGX%26pid%3DApi&q=0&b=1&p=0&a=0"
+      }
+    },
+    {
+      "_id": "elem-snuHqryX",
+      "attributes": {
+        "label": "NIMBY Residents",
+        "description": "Resist housing and school developments despite community needs",
+        "energy": "Medium",
+        "time": "Long-term",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-ssYRmnpu",
+      "attributes": {
+        "label": "EV  marketing",
+        "element type": "constraint",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ]
+      }
+    },
+    {
+      "_id": "elem-suIvt13X",
+      "attributes": {
+        "label": "Social media platforms",
+        "description": "Channels through which political ideas and misinformation spread",
+        "energy": "High",
+        "time": "Ongoing",
+        "titles of related stories": "Populism all around me, not just far away anymore",
+        "element type": "constructor"
+      }
+    },
+    {
+      "_id": "elem-sueDiGvs",
+      "attributes": {
+        "label": "require open source",
+        "element type": "Action",
+        "level": [
+          "1 Individual",
+          "2 niche",
+          "3 organizational",
+          "4 local",
+          "5 regional",
+          "6 national",
+          "7 EU"
+        ],
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-t1yJexni",
+      "attributes": {
+        "label": "LLM",
+        "element type": "Constructor",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-t7nNrelw",
+      "attributes": {
+        "label": "Climate change",
+        "element type": "constraint",
+        "description": "# Stories\n*We had an unusually destructive ice storm in the middle of April. It took down most of the trees in the city and with them, the powerlines. My city was without power for over a week. This highlighted the way that we take energy for granted, the power of community banding together, how ill prepared the city, province is for unusual events (no redundancy to deal with things in terms of supply chains etc.) and how much people can feel entitled and like the city is responsible, even for acts of god.*"
+      }
+    },
+    {
+      "_id": "elem-tDZwcGq6",
+      "attributes": {
+        "label": "Healthcare  professionals",
+        "description": "Individuals integrating AI into care and diagnostics workflows",
+        "energy": "High",
+        "time": "Medium-term",
+        "titles of related stories": "AI voor gesprekken in de zorg; Hulp bij diagnoses",
+        "element type": "Actor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-tQdBk7aB",
+      "attributes": {
+        "label": "Action  template",
+        "element type": "action",
+        "description": "We identify actions or micro-projects that can change the environment to make it more favorable to \"good stories\" and less favorable to \"bad stories.\"\n\nOnce we have gained familiarity with the process, the following typology of actions can be used to stimulate ideas and generate additions micro-interventions, particularly associated with different areas of the map:"
+      }
+    },
+    {
+      "_id": "elem-tTcf4rwB",
+      "attributes": {
+        "label": "dd"
+      }
+    },
+    {
+      "_id": "elem-tVfvPtBP",
+      "attributes": {
+        "label": "Tech skepticism",
+        "description": "Public questioning of AI accuracy and potential hallucination issues",
+        "energy": "Medium",
+        "time": "Short-term",
+        "titles of related stories": "Kan ik ChatGPT echt vertrouwen?",
+        "element type": "Action",
+        "author": "LLM",
+        "level": [
+          "1 Individual",
+          "2 niche"
+        ]
+      }
+    },
+    {
+      "_id": "elem-tbf9FScO",
+      "attributes": {
+        "label": "An ever increasing availability of data (and potential surveillance)",
+        "element type": "Constraint",
+        "time": "Long-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-tbtLch4F",
+      "attributes": {
+        "label": "Parent's association",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-tcMBStvX",
+      "attributes": {
+        "label": "Money",
+        "element type": "constraint",
+        "description": "## Stories\n*\nI attended a presentation by a sociologist who is working with the local theatre to engage villagers in giving the theatre a meaningful place in the community. It was very interesting and showed the problem of housing. I never knew that 40% of the houses in this village are secondary homes. Young people have trouble finding a place locally. Mind you, there is also not kuch economic activity, and many young people choose to live in cities these days. There was one person that I found interesting, because he thinks systemically about issues. He was talking about the commons in a way that I hadn't heard before. Many people benefit from the area, it's a great nature tourism place, but all we get back is the money they spend locally. Our thinking is so dominated by money and teh economy. We have to change the way we think about ourselves, our environment, the way we live, the solutions we can find together. The concept of the commons may be brought back to life. What if we manage to renovate the old textile buildings that are now empty, for housing of young people? One person has space to make an apprtment in her house, but she is not doing it, because too many rules and morms will make it costly, and then the rights of the tenants are soo strong, you can never get people out anymore. Hmm, who knows what we could do if we just tried to come together? A seed had been planted...*\n\n*"
+      }
+    },
+    {
+      "_id": "elem-toctzZAz",
+      "attributes": {
+        "label": "Municipal  Council",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Democracy - Faireness - Social Justice"
+        ]
+      }
+    },
+    {
+      "_id": "elem-uGtsV3gd",
+      "attributes": {
+        "label": "Car sharing service providers",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-uKH55du6",
+      "attributes": {
+        "label": "Constraint  template",
+        "element type": "constraint",
+        "description": "Constraints are everything that structures and influences a system. They affect the model and the possibilities it offers. They can be positive or negative in relation to the desired evolution."
+      }
+    },
+    {
+      "_id": "elem-uaXFbgIp",
+      "attributes": {
+        "label": "Loss of  cognitive  capabilities",
+        "element type": "Constraint",
+        "description": "",
+        "titles of related stories": [],
+        "time": "Medium-term",
+        "energy": "Low"
+      }
+    },
+    {
+      "_id": "elem-ulE7EkGy",
+      "attributes": {
+        "label": "a constraint",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-uoYHzeVk",
+      "attributes": {
+        "label": "Round Table Participants",
+        "description": "Shifted from frustration to action via dialogue",
+        "energy": "High",
+        "time": "Medium",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-urRgbJMz",
+      "attributes": {
+        "label": "Citizens",
+        "element type": "Actor"
+      }
+    },
+    {
+      "_id": "elem-urTk6hHU",
+      "attributes": {
+        "label": "Tipping points",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-usj49bua",
+      "attributes": {
+        "label": "bad Public transportation",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-uvkYsSUU",
+      "attributes": {
+        "label": "Reflect on Best way to use AI in education",
+        "element type": "Action",
+        "level": [
+          "5 regional",
+          "6 national",
+          "7 EU"
+        ],
+        "description": "Optimize the use of AI in education\n\nRedesign education with and for AI\nLearn how to use AI besides finding an answer to a problem.\nUse AI to test  knowledge \nImpose content on MBA programs",
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-uw0Qjdbr",
+      "attributes": {
+        "label": "Lack of transparency and reporting",
+        "element type": "Constraint",
+        "time": "Medium-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-vBUYQYtZ",
+      "attributes": {
+        "label": "Tourists - behaviour",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-vQ6c0DQW",
+      "attributes": {
+        "label": "AI Alignment",
+        "element type": "Constraint",
+        "description": "Wether future capable AI systems will be aigned with Human values\nSee  conflict between Anthropic and US government on usage of AI models for military\nDistinguish alignment for society vs Alignment for companies",
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-vqeE3205",
+      "attributes": {
+        "label": "National legislation limitations",
+        "description": "Legal restrictions preventing EU citizens from equal electoral participation",
+        "energy": "High",
+        "time": "Medium-term",
+        "titles of related stories": "Disenfranchisement",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-vsCtQtnj",
+      "attributes": {
+        "label": "raise public awareness of road accidents",
+        "element type": "Action",
+        "level": [
+          "2 niche",
+          "3 organizational",
+          "4 local",
+          "5 regional",
+          "6 national"
+        ]
+      }
+    },
+    {
+      "_id": "elem-wJ1BnkZu",
+      "attributes": {
+        "label": "NGO",
+        "element type": "actor",
+        "titles of related stories": [
+          "SECTION : Mobility and transport"
+        ]
+      }
+    },
+    {
+      "_id": "elem-wQ7GZtMT",
+      "attributes": {
+        "label": "Neighbors",
+        "description": "Self-organized to solve local issues (Telegram group)",
+        "energy": "High",
+        "time": "Short-term",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-xC60JbA9",
+      "attributes": {
+        "label": "recommendation  algorithms of  social media",
+        "element type": "Constraint",
+        "energy": "Medium",
+        "time": "Short-term"
+      }
+    },
+    {
+      "_id": "elem-xHRA8DFB",
+      "attributes": {
+        "label": "Community  Empowerement",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-xOe2uEIX",
+      "attributes": {
+        "label": "Action  template",
+        "element type": "Constructor"
+      }
+    },
+    {
+      "_id": "elem-xQ8me0Wf",
+      "attributes": {
+        "label": "new elemeny",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-xRg1jWVR",
+      "attributes": {
+        "label": "Collective  Consciousness",
+        "element type": "constraint"
+      }
+    },
+    {
+      "_id": "elem-xuD0t7Pp",
+      "attributes": {
+        "label": "Impact of agents on the economy",
+        "element type": "Action",
+        "level": [
+          "8 global"
+        ],
+        "time": "Medium-term",
+        "energy": "Medium"
+      }
+    },
+    {
+      "_id": "elem-y0o2slGD",
+      "attributes": {
+        "label": "Impact on labour market",
+        "element type": "Constraint"
+      }
+    },
+    {
+      "_id": "elem-yTJKS5of",
+      "attributes": {
+        "label": "Youth voters",
+        "description": "Young individuals whose engagement or disengagement affects democracy",
+        "energy": "Medium",
+        "time": "Short-term",
+        "titles of related stories": "Citizens desengagement; Flashmob for Vote",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-yloldmBI",
+      "attributes": {
+        "label": "EU technological  independence",
+        "element type": "Constraint",
+        "time": "Long-term",
+        "energy": "High"
+      }
+    },
+    {
+      "_id": "elem-yxLDY7UQ",
+      "attributes": {
+        "label": "Data analisys about health impact (polution and/or accidents)",
+        "element type": "Action",
+        "level": [
+          "4 local",
+          "5 regional",
+          "6 national",
+          "7 EU"
+        ]
+      }
+    },
+    {
+      "_id": "elem-z8an2dRW",
+      "attributes": {
+        "label": "AI developers",
+        "description": "Entities responsible for creating and deploying AI applications",
+        "energy": "High",
+        "time": "Ongoing",
+        "titles of related stories": "AI en de verdwijnende stemmen; AI voor gesprekken in de zorg",
+        "element type": "actor"
+      }
+    },
+    {
+      "_id": "elem-zHZlLyzd",
+      "attributes": {}
+    },
+    {
+      "_id": "elem-zTgvm9de",
+      "attributes": {
+        "label": "Women  professionals",
+        "description": "Female voices navigating tech-driven societal expectations and ethical dilemmas\nGender bias ??",
+        "energy": "Low",
+        "time": "Medium-term",
+        "titles of related stories": "Vliegschaamte (?); AI en creatieve makers: hebben we nog zin??",
+        "element type": "Actor",
+        "author": "LLM"
+      }
+    },
+    {
+      "_id": "elem-zV2E53O7",
+      "attributes": {
+        "label": "Legislation",
+        "element type": "constraint",
+        "titles of related stories": [
+          "Vittima della transizione green o delle autorità italiane?"
+        ]
+      }
+    }
+  ],
+  "connections": [
+    {
+      "_id": "conn-3dZEK5uZ",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-31BbC8QD",
+      "to": "elem-28LJ7KJw"
+    },
+    {
+      "_id": "conn-6f7nVQUK",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": true,
+      "attributes": {},
+      "from": "elem-ShPK6To5",
+      "to": "elem-DMUzO83V"
+    },
+    {
+      "_id": "conn-Ab9T5U8e",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-DMUzO83V",
+      "to": "elem-Ex3BwpvX"
+    },
+    {
+      "_id": "conn-CQpfksVX",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-31BbC8QD",
+      "to": "elem-42UR0VHe"
+    },
+    {
+      "_id": "conn-CnP8j2Ji",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-vsCtQtnj",
+      "to": "elem-QfpELheL"
+    },
+    {
+      "_id": "conn-GWrlTILc",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "connection type": "opposes",
+        "description": "The generalized focus on monetary gauns  hinders the developement of the commons"
+      },
+      "from": "elem-tcMBStvX",
+      "to": "elem-qFQtH2SS"
+    },
+    {
+      "_id": "conn-HJ8YItby",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-DMUzO83V",
+      "to": "elem-FumKewdG"
+    },
+    {
+      "_id": "conn-JncuCwJg",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-VUY0GqvW",
+      "to": "elem-nqp6IAjz"
+    },
+    {
+      "_id": "conn-JzrFmHlh",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-ShPK6To5",
+      "to": "elem-urRgbJMz"
+    },
+    {
+      "_id": "conn-LaBcwPJ3",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-28LJ7KJw",
+      "to": "elem-TcniXJCr"
+    },
+    {
+      "_id": "conn-MXcC7WX8",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-31BbC8QD",
+      "to": "elem-8oioAea3"
+    },
+    {
+      "_id": "conn-OkGWpDCF",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-LmUeFpYZ",
+      "to": "elem-l3rMtH54"
+    },
+    {
+      "_id": "conn-PGCdG3cn",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": true,
+      "attributes": {
+        "connection type": "related to"
+      },
+      "from": "elem-tbtLch4F",
+      "to": "elem-ebrYlsdb"
+    },
+    {
+      "_id": "conn-RVzuySHA",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "connection type": "promotes"
+      },
+      "from": "elem-tbtLch4F",
+      "to": "elem-YgrMY82W"
+    },
+    {
+      "_id": "conn-V46Omint",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "label": ""
+      },
+      "from": "elem-yxLDY7UQ",
+      "to": "elem-Ex3BwpvX"
+    },
+    {
+      "_id": "conn-WcBs7ncR",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-DMUzO83V",
+      "to": "elem-8oioAea3"
+    },
+    {
+      "_id": "conn-Za6RQJdl",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-9TjLly9d",
+      "to": "elem-KLTMIhaT"
+    },
+    {
+      "_id": "conn-g9FSlRKj",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-31BbC8QD",
+      "to": "elem-QfpELheL"
+    },
+    {
+      "_id": "conn-iHmGHpwV",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-vsCtQtnj",
+      "to": "elem-urRgbJMz"
+    },
+    {
+      "_id": "conn-iMr2rlZt",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-9TjLly9d",
+      "to": "elem-KLTMIhaT"
+    },
+    {
+      "_id": "conn-jSbCyU2i",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-Ex3BwpvX",
+      "to": "elem-vsCtQtnj"
+    },
+    {
+      "_id": "conn-kin4g53B",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-OvKW16Hj",
+      "to": "elem-Zvw3JS34"
+    },
+    {
+      "_id": "conn-qv1uY3og",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-yxLDY7UQ",
+      "to": "elem-LmUeFpYZ"
+    },
+    {
+      "_id": "conn-r5yLkJlo",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-nqp6IAjz",
+      "to": "elem-XP72UypO"
+    },
+    {
+      "_id": "conn-s36H21wp",
+      "direction": "undirected",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-DMUzO83V",
+      "to": "elem-urRgbJMz"
+    },
+    {
+      "_id": "conn-sx8PHrzi",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-C94Kugym",
+      "to": "elem-l3rMtH54"
+    },
+    {
+      "_id": "conn-wDIoCbXU",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {
+        "connection type": "opposes"
+      },
+      "from": "elem-cniGWyV5",
+      "to": "elem-YgrMY82W"
+    },
+    {
+      "_id": "conn-yagGFCCV",
+      "direction": "directed",
+      "delayed": false,
+      "reversed": false,
+      "attributes": {},
+      "from": "elem-C94Kugym",
+      "to": "elem-yxLDY7UQ"
+    }
+  ],
+  "loops": [],
+  "maps": [
+    {
+      "_id": "map-k2fn5aG4",
+      "name": "AI and society",
+      "description": "**Actors**\n[[list \"actor\" ]]\n\n**Constraints**\n[[list \"constraint\"]]\n\n**Constructor**\n[[list \"constructor\"]]\n\n**Actions** sorted by level (low to high)\n[[list?sort=level \"action\"]]\n\n**Roles**\n[[list \"role\"]]\n\n\nCC BY-SA  2025,2026 . Roberto Bonino LUSVAL  This work includiding the associated code  is openly licensed via CC BY-SA https://creativecommons.org/licenses/by-sa/4.0/",
+      "scale": 1,
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "defaultPerspective": "pers-WorvuOnA",
+      "defaultElementBehavior": "floating",
+      "defaultConnectionDirection": "directed",
+      "elements": [
+        {
+          "_id": "node-0GRB5RC6",
+          "position": {
+            "x": 438.30576685802197,
+            "y": -458.0023757203565
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-t1yJexni"
+        },
+        {
+          "_id": "node-0QUI0j0G",
+          "position": {
+            "x": -640.816419818696,
+            "y": -1003.647934871718
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-U28D3Vs7"
+        },
+        {
+          "_id": "node-1epqhRVa",
+          "position": {
+            "x": -37.01278048036145,
+            "y": 16.417210211460077
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-rFMI2Tvh"
+        },
+        {
+          "_id": "node-2FHLzUm8",
+          "position": {
+            "x": -848.4525890175646,
+            "y": 371.7783033458062
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-lMjQQ4n7"
+        },
+        {
+          "_id": "node-2HKzsOcy",
+          "position": {
+            "x": 52.05020881578453,
+            "y": -574.5096628790927
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-VDtg9Fwd"
+        },
+        {
+          "_id": "node-2NpFIULR",
+          "position": {
+            "x": -758.9390252625976,
+            "y": -227.49522277657164
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-xC60JbA9"
+        },
+        {
+          "_id": "node-2VuxO0jR",
+          "position": {
+            "x": -650.134833591847,
+            "y": 173.15226526582376
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-X5HXZdWD"
+        },
+        {
+          "_id": "node-35ttgtuT",
+          "position": {
+            "x": 548.4083319080815,
+            "y": -747.6043832938841
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-8TiGhdcF"
+        },
+        {
+          "_id": "node-48UODWHW",
+          "position": {
+            "x": -1056.3415043499874,
+            "y": 735.4342078611419
+          },
+          "pinned": false,
+          "style": {},
+          "element": "elem-jwdevrlw"
+        },
+        {
+          "_id": "node-4gMW1ag2",
+          "position": {
+            "x": -485.9117342362847,
+            "y": 135.8160188951303
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-TvRJe85l"
+        },
+        {
+          "_id": "node-55oXcJpm",
+          "position": {
+            "x": -443.1689353610704,
+            "y": 361.63567234151225
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-J2pWS6Ud"
+        },
+        {
+          "_id": "node-5ND4Jwjv",
+          "position": {
+            "x": -1030.1828167262604,
+            "y": 460.0080100795111
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-DADmIdjc"
+        },
+        {
+          "_id": "node-6Jsr0Kti",
+          "position": {
+            "x": -357.42442586871977,
+            "y": -461.7382700126785
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-BxY5wfMc"
+        },
+        {
+          "_id": "node-6oCJp6gK",
+          "position": {
+            "x": 33.56435152617273,
+            "y": -366.9355209121178
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-h2hVUzLn"
+        },
+        {
+          "_id": "node-70P3xrnS",
+          "position": {
+            "x": -349.50642931025004,
+            "y": -618.2515063335453
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-6lvAUgIH"
+        },
+        {
+          "_id": "node-8GMVx5EM",
+          "position": {
+            "x": -12.985939886886378,
+            "y": -116.62065865575089
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-dTWRzTOQ"
+        },
+        {
+          "_id": "node-8PSmkQHX",
+          "position": {
+            "x": -61.56410967617464,
+            "y": 348.8488673440119
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-zTgvm9de"
+        },
+        {
+          "_id": "node-8V5E3fQs",
+          "position": {
+            "x": 281.93836979772226,
+            "y": 270.18155466613257
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-9aWeDd4u"
+        },
+        {
+          "_id": "node-8vUuP4Uw",
+          "position": {
+            "x": -1187.480491544028,
+            "y": 413.2265968622696
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-jSUUz6Ya"
+        },
+        {
+          "_id": "node-AoHHw3Fo",
+          "position": {
+            "x": 566.6658077596229,
+            "y": -256.01506951956145
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-yloldmBI"
+        },
+        {
+          "_id": "node-BrAfvPdj",
+          "position": {
+            "x": 271.1784079207495,
+            "y": 122.19609870388147
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Buyciykl"
+        },
+        {
+          "_id": "node-CLhkvNi0",
+          "position": {
+            "x": -436.9536689907831,
+            "y": 242.91841445497255
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-g6hDygVE"
+        },
+        {
+          "_id": "node-CRmis3pU",
+          "position": {
+            "x": -709.2059102380986,
+            "y": 37.08399785514587
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-7IIwmfH4"
+        },
+        {
+          "_id": "node-CufZmbhj",
+          "position": {
+            "x": -155.43455457987065,
+            "y": -114.99621182024086
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-kUVCKwf9"
+        },
+        {
+          "_id": "node-EJ3kPXD9",
+          "position": {
+            "x": -360.62500420493336,
+            "y": -827.0958298366123
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-gVR6RAVu"
+        },
+        {
+          "_id": "node-G0TqrVpk",
+          "position": {
+            "x": -321.29288487660347,
+            "y": -140.65392428027783
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-h0TaXeeu"
+        },
+        {
+          "_id": "node-I7UMOPmO",
+          "position": {
+            "x": 156.3744963666337,
+            "y": -737.6080865858601
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-OJ82IBjd"
+        },
+        {
+          "_id": "node-ISGqImWZ",
+          "position": {
+            "x": 487.8751180165907,
+            "y": 46.106661939114915
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ECmvjUE6"
+        },
+        {
+          "_id": "node-IUWa0ea5",
+          "position": {
+            "x": -688.4558951726948,
+            "y": -348.3425321179528
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-LGYiZI5N"
+        },
+        {
+          "_id": "node-Ij41hCWE",
+          "position": {
+            "x": 296.3194399341764,
+            "y": -457.0287132143428
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-1oELXLCh"
+        },
+        {
+          "_id": "node-JhVGWZZc",
+          "position": {
+            "x": -682.7243617138971,
+            "y": 488.4153283337441
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-DM2LJ6nm"
+        },
+        {
+          "_id": "node-K3hdj3g1",
+          "position": {
+            "x": -97.64467991713265,
+            "y": 173.246783404571
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-xuD0t7Pp"
+        },
+        {
+          "_id": "node-KWtIKrxS",
+          "position": {
+            "x": 773.5101696312117,
+            "y": -582.3489440642671
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-a6hNjMiz"
+        },
+        {
+          "_id": "node-LMSmgHzY",
+          "position": {
+            "x": -612.4227897678127,
+            "y": -167.37852515564188
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-b6xeuvHv"
+        },
+        {
+          "_id": "node-LZ2aZu7M",
+          "position": {
+            "x": -933.100206184818,
+            "y": 607.1780261655583
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-7AUtITek"
+        },
+        {
+          "_id": "node-LiH0VyH6",
+          "position": {
+            "x": 692.1246963569979,
+            "y": -406.9947489319677
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-UaxOGPVf"
+        },
+        {
+          "_id": "node-MqU3RX6k",
+          "position": {
+            "x": -288.19028735581963,
+            "y": -716.3212676178773
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-tDZwcGq6"
+        },
+        {
+          "_id": "node-MzP8TQDl",
+          "position": {
+            "x": -1027.6137418253847,
+            "y": 228.98800670998338
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Av6Ohxw4"
+        },
+        {
+          "_id": "node-N4BJHYCV",
+          "position": {
+            "x": -496.14829047950377,
+            "y": -846.6544073020458
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-5OfB7L0M"
+        },
+        {
+          "_id": "node-O2kQKW8F",
+          "position": {
+            "x": -210.7905847589551,
+            "y": 256.4767347644544
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-OJiRsfnh"
+        },
+        {
+          "_id": "node-O7k3hVTC",
+          "position": {
+            "x": -893.4084422680221,
+            "y": -489.28993611652936
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-SEqvAhTk"
+        },
+        {
+          "_id": "node-OMXbrlM5",
+          "position": {
+            "x": -76.89086550225743,
+            "y": -253.6094311581826
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-B10tn88i"
+        },
+        {
+          "_id": "node-OoYSvaV7",
+          "position": {
+            "x": -100.73322556413616,
+            "y": -707.1469548057714
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-6tu0C2do"
+        },
+        {
+          "_id": "node-Oyyw2waP",
+          "position": {
+            "x": 231.91751047624783,
+            "y": -114.4884699139069
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-1iEzqMYx"
+        },
+        {
+          "_id": "node-PHddpnMZ",
+          "position": {
+            "x": 180.71349155917972,
+            "y": 74.49953607939287
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-98FkS1k9"
+        },
+        {
+          "_id": "node-PbksJW9L",
+          "position": {
+            "x": 30.324393367055293,
+            "y": 129.30444630593752
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-28LJ7KJw"
+        },
+        {
+          "_id": "node-RVC2sS4v",
+          "position": {
+            "x": -265.49877701700177,
+            "y": 141.03603255493562
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-72YR0Y6a"
+        },
+        {
+          "_id": "node-SwgapH5Q",
+          "position": {
+            "x": 25.829687739100716,
+            "y": 441.07636281700553
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-52wttbnf"
+        },
+        {
+          "_id": "node-Tfh4aV5w",
+          "position": {
+            "x": 595.4220522943762,
+            "y": -541.6483483666384
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-3sjx76m6"
+        },
+        {
+          "_id": "node-VOZ7IdcG",
+          "position": {
+            "x": -238.73733073300122,
+            "y": -243.61897406046182
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ra3dboLM"
+        },
+        {
+          "_id": "node-VWLoxhgV",
+          "position": {
+            "x": 683.7709073942609,
+            "y": -161.99650900037932
+          },
+          "pinned": false,
+          "style": {},
+          "element": "elem-emSwMaKu"
+        },
+        {
+          "_id": "node-WErlDFUc",
+          "position": {
+            "x": 786.0430313982787,
+            "y": -34.851148832521545
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-PoencBTQ"
+        },
+        {
+          "_id": "node-WaZUbXH0",
+          "position": {
+            "x": -1163.0302804559815,
+            "y": 608.2682605057859
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-K4GImhlA"
+        },
+        {
+          "_id": "node-WqNvPj3v",
+          "position": {
+            "x": -221.32328547120702,
+            "y": 466.1349504034841
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-uaXFbgIp"
+        },
+        {
+          "_id": "node-XdO39sVc",
+          "position": {
+            "x": -466.09055147100514,
+            "y": -384.7917153637361
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-b9iSvCdc"
+        },
+        {
+          "_id": "node-YnM2GbG9",
+          "position": {
+            "x": -426.9727231669016,
+            "y": -35.047157273544656
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-RWm4dznc"
+        },
+        {
+          "_id": "node-Yp9NevLm",
+          "position": {
+            "x": -215.26342842893823,
+            "y": 0.6293869623984996
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-r8mDlb74"
+        },
+        {
+          "_id": "node-YrnKdnnE",
+          "position": {
+            "x": -409.5453936142025,
+            "y": -221.88467907028013
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-q02NmbAb"
+        },
+        {
+          "_id": "node-YyYUnzu6",
+          "position": {
+            "x": -371.1078367369529,
+            "y": 60.52966592415745
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-vQ6c0DQW"
+        },
+        {
+          "_id": "node-ZTaem5e0",
+          "position": {
+            "x": 124.74998934879487,
+            "y": 289.4707097922639
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Ov15erWb"
+        },
+        {
+          "_id": "node-ZlpugA1i",
+          "position": {
+            "x": -966.6636023494264,
+            "y": -258.3056932094441
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-LZWrcMFE"
+        },
+        {
+          "_id": "node-aRQRIuxI",
+          "position": {
+            "x": -609.4080351309744,
+            "y": 302.6209989995832
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-I2XXFk5y"
+        },
+        {
+          "_id": "node-aotWbE1R",
+          "position": {
+            "x": 571.1611116649833,
+            "y": -921.8061726589606
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-T8Zq832a"
+        },
+        {
+          "_id": "node-bsA1wRzb",
+          "position": {
+            "x": -568.0209134111857,
+            "y": -507.0263498103461
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-7wzwOEwX"
+        },
+        {
+          "_id": "node-d0A2IMe3",
+          "position": {
+            "x": 906.3060980421033,
+            "y": -186.51699895443068
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-R5EgJGZt"
+        },
+        {
+          "_id": "node-dkwKXHqZ",
+          "position": {
+            "x": -358.85556609914147,
+            "y": 455.7575004733326
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-RFiNRQ1V"
+        },
+        {
+          "_id": "node-dlj9S6mj",
+          "position": {
+            "x": 14.408589396457952,
+            "y": -855.2827507642719
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-uw0Qjdbr"
+        },
+        {
+          "_id": "node-g0vqjSrC",
+          "position": {
+            "x": -264.57437601584087,
+            "y": 660.8340766068044
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-HrSbnkj0"
+        },
+        {
+          "_id": "node-gMj0Lo2b",
+          "position": {
+            "x": 592.2435349071606,
+            "y": -56.445650619787514
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-tbf9FScO"
+        },
+        {
+          "_id": "node-hD59N05I",
+          "position": {
+            "x": -121.14555268979983,
+            "y": 591.93545476959
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-fflvhkjP"
+        },
+        {
+          "_id": "node-hEQrFOUO",
+          "position": {
+            "x": -832.612703785896,
+            "y": 755.6986977055146
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-VYsL5mBB"
+        },
+        {
+          "_id": "node-iFt6r05l",
+          "position": {
+            "x": -524.5248721219866,
+            "y": 701.0851053739888
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-AT8rG4YO"
+        },
+        {
+          "_id": "node-jIpOYTmB",
+          "position": {
+            "x": 466.0759592726322,
+            "y": -584.7405362887722
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-g5uEhppR"
+        },
+        {
+          "_id": "node-jxfbMHtt",
+          "position": {
+            "x": -428.95934987674025,
+            "y": -710.8242496867751
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-QAequ3H6"
+        },
+        {
+          "_id": "node-kmTpKn2t",
+          "position": {
+            "x": 604.982908999592,
+            "y": 324.0306445449921
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-nqp6IAjz"
+        },
+        {
+          "_id": "node-lJdwaPK2",
+          "position": {
+            "x": 143.1703112678076,
+            "y": -432.39807887526234
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-1L75Nrcs"
+        },
+        {
+          "_id": "node-mgmCbfte",
+          "position": {
+            "x": -140.09332114298778,
+            "y": -981.3176994154314
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-sueDiGvs"
+        },
+        {
+          "_id": "node-mh1LyrCY",
+          "position": {
+            "x": 714.5480469650471,
+            "y": -295.6912462875383
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-CotUiAy5"
+        },
+        {
+          "_id": "node-nFGH82cF",
+          "position": {
+            "x": 107.31056049567164,
+            "y": -208.86414230146144
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ovRWERuD"
+        },
+        {
+          "_id": "node-nKk59laA",
+          "position": {
+            "x": 441.3906671539776,
+            "y": -180.61363602010678
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Ra7J1wxg"
+        },
+        {
+          "_id": "node-na4HuRlY",
+          "position": {
+            "x": -283.27872462560947,
+            "y": 360.0737137546786
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-4Y3XGUCn"
+        },
+        {
+          "_id": "node-nc8QFOFx",
+          "position": {
+            "x": 427.66543947132214,
+            "y": -316.7544862317228
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-oQjjAiXN"
+        },
+        {
+          "_id": "node-neH3AOMu",
+          "position": {
+            "x": 396.62656576085146,
+            "y": -826.9681791729192
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-7gsPomDb"
+        },
+        {
+          "_id": "node-oBQj4s4f",
+          "position": {
+            "x": -490.3875687759056,
+            "y": -150.32602981123335
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-XP72UypO"
+        },
+        {
+          "_id": "node-pDmbpAJg",
+          "position": {
+            "x": -992.2105105843677,
+            "y": -587.2163652290437
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-SHRljgRF"
+        },
+        {
+          "_id": "node-qSTHkdUO",
+          "position": {
+            "x": 1050.320992798188,
+            "y": -965.6176837164322
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-MRJ3OIzc"
+        },
+        {
+          "_id": "node-rMcgE98L",
+          "position": {
+            "x": -1170.6484221291107,
+            "y": -810.5454578243863
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-4sL01GBy"
+        },
+        {
+          "_id": "node-roTJH5Rh",
+          "position": {
+            "x": 111.17319068083964,
+            "y": -39.747057524448685
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-8xKZCzDk"
+        },
+        {
+          "_id": "node-sDfEo2n3",
+          "position": {
+            "x": -403.40526506484895,
+            "y": 565.0258851267539
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-4tS4Pw5Z"
+        },
+        {
+          "_id": "node-sh0zt85T",
+          "position": {
+            "x": 279.39686668313414,
+            "y": -1034.6371417103314
+          },
+          "pinned": true,
+          "style": {
+            "fontSize": 20
+          },
+          "element": "elem-U4anTlbT"
+        },
+        {
+          "_id": "node-t0kN2rAr",
+          "position": {
+            "x": -1086.5978774316961,
+            "y": -212.50685384438938
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Srix1cOb"
+        },
+        {
+          "_id": "node-u9AXVIzB",
+          "position": {
+            "x": -571.0915170619699,
+            "y": 43.535720822828026
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-mVczF3zA"
+        },
+        {
+          "_id": "node-uezQxhR2",
+          "position": {
+            "x": 573.0081611890022,
+            "y": -382.0300090426895
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-nJij097X"
+        },
+        {
+          "_id": "node-umAitdF7",
+          "position": {
+            "x": -876.0754666122633,
+            "y": 13.58277266388855
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-tVfvPtBP"
+        },
+        {
+          "_id": "node-uwqUU8GV",
+          "position": {
+            "x": -688.320922621289,
+            "y": 630.8190008644491
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-YMfDF6Ia"
+        },
+        {
+          "_id": "node-wAh6bEZ3",
+          "position": {
+            "x": 218.0526367133584,
+            "y": 686.6008717215575
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-VUY0GqvW"
+        },
+        {
+          "_id": "node-wLyRIxpm",
+          "position": {
+            "x": 225.18109033540298,
+            "y": -585.4635600948924
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-uvkYsSUU"
+        },
+        {
+          "_id": "node-xFHBmjG3",
+          "position": {
+            "x": -847.9263120099548,
+            "y": -136.35007160798304
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-CMj4fCl9"
+        },
+        {
+          "_id": "node-xTVdHERG",
+          "position": {
+            "x": -848.0973835413006,
+            "y": -369.8846408007435
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-3BMFYuhS"
+        },
+        {
+          "_id": "node-xkBzPvok",
+          "position": null,
+          "pinned": false,
+          "style": {},
+          "element": "elem-ozO6xJWz"
+        }
+      ],
+      "connections": [],
+      "loops": []
+    },
+    {
+      "_id": "map-ufmxCP1e",
+      "name": "Climate Adaptation",
+      "description": "**Actors**\n[[list \"actor\"]]\n\n**Constraints**\n[[list \"constraint\"]]\n\n**Constructor**\n[[list \"constructor\"]]\n\n**Actions**\n[[list \"action\"]]\n\n**Roles**\n[[list \"role\"]]\n\n\n© 2025 . Roberto Bonino LUSVAL  This work includiding the associated code  is openly licensed via CC BY-SA https://creativecommons.org/licenses/by-sa/4.0/",
+      "scale": 1,
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "defaultPerspective": "pers-gLuMdizq",
+      "defaultElementBehavior": "floating",
+      "defaultConnectionDirection": "directed",
+      "elements": [
+        {
+          "_id": "node-13WmiqD4",
+          "position": {
+            "x": -1090.7276183583344,
+            "y": -151.80976455095572
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ni7HqbdH"
+        },
+        {
+          "_id": "node-1Tz7bTRz",
+          "position": {
+            "x": -1121.9327082512043,
+            "y": 403.9629781733191
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ssYRmnpu"
+        },
+        {
+          "_id": "node-2Osz0qvV",
+          "position": {
+            "x": 273.21894100020495,
+            "y": -786.1224243504246
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-zV2E53O7"
+        },
+        {
+          "_id": "node-4G5KJC7I",
+          "position": {
+            "x": -283.6515511500484,
+            "y": -997.4723510080922
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-P1ILrPzb"
+        },
+        {
+          "_id": "node-4v1ru8Wd",
+          "position": {
+            "x": -1292.7249707607887,
+            "y": 276.5180451745282
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-wJ1BnkZu"
+        },
+        {
+          "_id": "node-6ysVZTC9",
+          "position": {
+            "x": -154.13755029364293,
+            "y": -505.8840170682461
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-mOo8tZBP"
+        },
+        {
+          "_id": "node-8WhA8XPc",
+          "position": {
+            "x": -911.9978811291218,
+            "y": 528.8510685253731
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-MQsE7HXh"
+        },
+        {
+          "_id": "node-8y2OamPb",
+          "position": {
+            "x": -13.491903341967156,
+            "y": -387.49011961707214
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-iwISyeZl"
+        },
+        {
+          "_id": "node-91JSLCEl",
+          "position": {
+            "x": -661.5481292068193,
+            "y": 483.7114526931559
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-YmyjUKNN"
+        },
+        {
+          "_id": "node-Af0DhCFj",
+          "position": {
+            "x": 55.16410265747804,
+            "y": 45.530291824879676
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-LJwUWXxD"
+        },
+        {
+          "_id": "node-Af7ZR22a",
+          "position": {
+            "x": -369.0446698896048,
+            "y": 331.1539063863074
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-QJpmdqNX"
+        },
+        {
+          "_id": "node-DtMqWLpS",
+          "position": {
+            "x": -479.79794214676156,
+            "y": 154.68441691387935
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-2H2haQtC"
+        },
+        {
+          "_id": "node-HUSgim4R",
+          "position": {
+            "x": -608.7061479409673,
+            "y": 305.29620609458385
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-toctzZAz"
+        },
+        {
+          "_id": "node-IwahA3Fm",
+          "position": {
+            "x": 559.3342424329903,
+            "y": 153.3409894592937
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-AGNygzLb"
+        },
+        {
+          "_id": "node-Kad9uizR",
+          "position": {
+            "x": 343.44871641451635,
+            "y": 85.52058996573724
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-rfQbDzga"
+        },
+        {
+          "_id": "node-NMHIejkl",
+          "position": {
+            "x": -212.88080960651834,
+            "y": -54.62462370522912
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Zv3VsPKj"
+        },
+        {
+          "_id": "node-PCKgnVI7",
+          "position": {
+            "x": 576.202509691762,
+            "y": -600.9425328564914
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-XLpmCf6L"
+        },
+        {
+          "_id": "node-PLiz2pzR",
+          "position": {
+            "x": -490.1826426081711,
+            "y": 666.9401563895851
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-qwoUPlPD"
+        },
+        {
+          "_id": "node-PbMOBZe6",
+          "position": {
+            "x": -530.747691072553,
+            "y": -39.86139751868593
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ofO1ryRb"
+        },
+        {
+          "_id": "node-RMeYd3Bw",
+          "position": {
+            "x": -354.65233282020097,
+            "y": -307.8930122297975
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-jfmaFjup"
+        },
+        {
+          "_id": "node-Ra1OTuvV",
+          "position": {
+            "x": -1081.4504084652608,
+            "y": 804.0943107662192
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-1W1WTz0D"
+        },
+        {
+          "_id": "node-SqFoHrQ2",
+          "position": {
+            "x": -720.6312576262044,
+            "y": 873.9372409376904
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Xoijw8OZ"
+        },
+        {
+          "_id": "node-TW1E4o2C",
+          "position": {
+            "x": -147.13469127540253,
+            "y": -207.11657957265408
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-A0fgQtqp"
+        },
+        {
+          "_id": "node-VMQSnMau",
+          "position": {
+            "x": 359.23983728688427,
+            "y": -470.17803201557
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-17zEmtHz"
+        },
+        {
+          "_id": "node-YV6FlhVx",
+          "position": {
+            "x": 123.45119444376576,
+            "y": 502.28683472476746
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-RpngOUmU"
+        },
+        {
+          "_id": "node-YxrE0XGR",
+          "position": {
+            "x": -166.8233128774741,
+            "y": 429.15225409178424
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-lAHPAxjG"
+        },
+        {
+          "_id": "node-bHNoDnjp",
+          "position": {
+            "x": -801.2492203297331,
+            "y": -211.89925485045694
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-iwUV3SrG"
+        },
+        {
+          "_id": "node-c129Q6b0",
+          "position": {
+            "x": -306.36414989127024,
+            "y": -633.9609229053447
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-KMV0cPG7"
+        },
+        {
+          "_id": "node-gEYnNv1z",
+          "position": {
+            "x": 421.784831703729,
+            "y": -988.5954664680452
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Nt2YBIwz"
+        },
+        {
+          "_id": "node-gxk32uzJ",
+          "position": {
+            "x": -281.3615988089166,
+            "y": 117.92302739154421
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-gaiwPvKz"
+        },
+        {
+          "_id": "node-h9ngGHJx",
+          "position": {
+            "x": 214.63616355355248,
+            "y": -72.60721506087437
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-4LAUfKQf"
+        },
+        {
+          "_id": "node-l2QwG8ei",
+          "position": {
+            "x": 545.3717489691414,
+            "y": -67.75372116143546
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-p1WzAf0W"
+        },
+        {
+          "_id": "node-lNFKoawV",
+          "position": {
+            "x": 393.7109428283935,
+            "y": 317.668197933756
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Ql3Q83S6"
+        },
+        {
+          "_id": "node-lsHytgsQ",
+          "position": {
+            "x": 529.40072120119,
+            "y": -819.3713412459305
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-gOlIKetl"
+        },
+        {
+          "_id": "node-msiiFoiP",
+          "position": {
+            "x": -705.1360795532694,
+            "y": 169.12207439036393
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ISNAqEoW"
+        },
+        {
+          "_id": "node-pCdy5QzR",
+          "position": {
+            "x": 180.3754189370106,
+            "y": -284.45748424815105
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-VM5wteg7"
+        },
+        {
+          "_id": "node-pvhpSXVR",
+          "position": {
+            "x": -1324.8341547594196,
+            "y": 875.2219339355998
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Q63AMtVR"
+        },
+        {
+          "_id": "node-pxqntrgs",
+          "position": {
+            "x": -973.610641558179,
+            "y": 41.40095313262216
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-oqwFSeZ6"
+        },
+        {
+          "_id": "node-qtkIQSCv",
+          "position": {
+            "x": -847.2634895499856,
+            "y": 320.679121572995
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-JOocFXqJ"
+        },
+        {
+          "_id": "node-rqEPbTLU",
+          "position": {
+            "x": -117.51646128088763,
+            "y": 240.14624203962452
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-jGyIk8CH"
+        },
+        {
+          "_id": "node-rrNVHUq3",
+          "position": {
+            "x": 145.38587051136219,
+            "y": 256.2451851171544
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-7Ac6xus6"
+        },
+        {
+          "_id": "node-sIKsITnx",
+          "position": {
+            "x": -165.77077270921137,
+            "y": 98.3647320972758
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-2fudlVsx"
+        },
+        {
+          "_id": "node-sV6ehzWl",
+          "position": {
+            "x": -738.1466617676201,
+            "y": 2.4525306569246106
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-pQsxNOW7"
+        },
+        {
+          "_id": "node-stPUIuzX",
+          "position": {
+            "x": 38.395734326768505,
+            "y": -159.77043686392557
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-kt5dmOuo"
+        },
+        {
+          "_id": "node-u2OVY1dJ",
+          "position": {
+            "x": -805.6769828190335,
+            "y": 692.9991507523208
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-RvR2sesb"
+        },
+        {
+          "_id": "node-uBSxMBWG",
+          "position": {
+            "x": 232.46568143393864,
+            "y": -992.9046866558215
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-UCmKTu5X"
+        },
+        {
+          "_id": "node-v1ZR0l5p",
+          "position": {
+            "x": 72.39638995476695,
+            "y": -758.6996460626433
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-QFTwwDkl"
+        },
+        {
+          "_id": "node-wtyLzoy8",
+          "position": {
+            "x": -1251.755979317789,
+            "y": 679.6267810364392
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-urRgbJMz"
+        },
+        {
+          "_id": "node-xTFV2Iqp",
+          "position": {
+            "x": 186.5272052845345,
+            "y": -611.8517769654575
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-pm8HEisY"
+        },
+        {
+          "_id": "node-z5UEHWpN",
+          "position": {
+            "x": -540.3868349377722,
+            "y": -511.9728433407502
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-fXBKAjeV"
+        }
+      ],
+      "connections": [],
+      "loops": []
+    },
+    {
+      "_id": "map-KvBBYe1s",
+      "name": "Eurosense-mobility and housing",
+      "description": "**Constraints**\n[[list \"constraint\"]]\n\n**Constructor**\n[[list \"constructor\"]]\n\n**Actors**\n[[list \"actor\"]]\n\n**Actions**\n[[list \"action\"]]\n\n**Roles**\n[[list \"role\"]]\n\n© 2025 . Roberto Bonino LUSVAL  This work includiding the associated code  is openly licensed via CC BY-SA https://creativecommons.org/licenses/by-sa/4.0/",
+      "scale": 1,
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "defaultPerspective": "pers-zSx6cMMO",
+      "defaultElementBehavior": "floating",
+      "defaultConnectionDirection": "directed",
+      "elements": [
+        {
+          "_id": "node-0gMvx8ZF",
+          "position": {
+            "x": -861.3934862572487,
+            "y": -86.91938512293355
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-kWWAqwK0"
+        },
+        {
+          "_id": "node-2FiM7gpE",
+          "position": {
+            "x": -620.5369949590475,
+            "y": -376.1386832556377
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-wQ7GZtMT"
+        },
+        {
+          "_id": "node-36I1bnKQ",
+          "position": {
+            "x": -584.8060132769588,
+            "y": -129.77567573460766
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-pyGdm7Tn"
+        },
+        {
+          "_id": "node-5SwYfdai",
+          "position": {
+            "x": 234.84265602080956,
+            "y": 356.3768842051012
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-P89LoNc8"
+        },
+        {
+          "_id": "node-5j0RfjSi",
+          "position": {
+            "x": 1104.2020064555081,
+            "y": 550.2566641040102
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-TGq7GOsM"
+        },
+        {
+          "_id": "node-63fjqllH",
+          "position": {
+            "x": 1003.0658096813265,
+            "y": -457.696531643889
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-2e60VWPV"
+        },
+        {
+          "_id": "node-H5C9zyw6",
+          "position": {
+            "x": -719.8396938648118,
+            "y": -624.8136415050967
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-jKqbboQ8"
+        },
+        {
+          "_id": "node-IlnZ7nXj",
+          "position": {
+            "x": 417.21733851837087,
+            "y": 708.8611572649774
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-M0FxKFvG"
+        },
+        {
+          "_id": "node-M3F2DMis",
+          "position": {
+            "x": 360.09239022122085,
+            "y": -224.52039434793585
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-FBRNr7iU"
+        },
+        {
+          "_id": "node-NkCxPcvx",
+          "position": {
+            "x": 476.39708249186674,
+            "y": -102.68782783475834
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-snuHqryX"
+        },
+        {
+          "_id": "node-PE7QjdHx",
+          "position": {
+            "x": 15.88381056070492,
+            "y": 250.87148867372912
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-2fudlVsx"
+        },
+        {
+          "_id": "node-PI1NqVtH",
+          "position": {
+            "x": -121.76709830308702,
+            "y": -30.46183999960941
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-jgbJOv55"
+        },
+        {
+          "_id": "node-RdDtFruO",
+          "position": {
+            "x": -377.0414146677122,
+            "y": -116.98727249436546
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-8cAtDkar"
+        },
+        {
+          "_id": "node-aJY8Havz",
+          "position": {
+            "x": -796.5361768829332,
+            "y": -310.2610006734965
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-aooeDXs6"
+        },
+        {
+          "_id": "node-dL6rSyfx",
+          "position": {
+            "x": 44.99379561250852,
+            "y": 175.8982358177286
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-YMI4QmI3"
+        },
+        {
+          "_id": "node-i7Xe9dqL",
+          "position": {
+            "x": 660.4471787652843,
+            "y": 47.822666602901805
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-cUMxFxZf"
+        },
+        {
+          "_id": "node-jUywg2n2",
+          "position": {
+            "x": 241.72713310339776,
+            "y": -386.6140807483285
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-uoYHzeVk"
+        },
+        {
+          "_id": "node-omVgkyIX",
+          "position": {
+            "x": -1079.274632618774,
+            "y": -366.2685233575792
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-oYRh54xO"
+        },
+        {
+          "_id": "node-p9p0Fxas",
+          "position": {
+            "x": -231.0267880008489,
+            "y": 380.9091909110392
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Q7zACJ4r"
+        },
+        {
+          "_id": "node-psuM36ZH",
+          "position": {
+            "x": 1240.3491836765063,
+            "y": 955.2274987728651
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-deo4Xo5F"
+        },
+        {
+          "_id": "node-tpFugsVn",
+          "position": {
+            "x": 1081.6027076865564,
+            "y": -186.49419401958522
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-jM3pVcXT"
+        },
+        {
+          "_id": "node-zddL0lux",
+          "position": {
+            "x": 641.0145119897979,
+            "y": 540.9220898913696
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-AorU7gvK"
+        }
+      ],
+      "connections": [],
+      "loops": []
+    },
+    {
+      "_id": "map-SswldY2J",
+      "name": "Mobility and transport",
+      "description": "Started during the 2026 Eurosense training session 3\n\n**Actors**\n[[list \"actor\" ]]\n\n**Constraints**\n[[list \"constraint\"]]\n\n**Constructor**\n[[list \"constructor\"]]\n\n**Actions** sorted by level (low to high)\n[[list?sort=level \"action\"]]\n\n**Roles**\n[[list \"role\"]]\n\n\nCC BY-SA  2025,2026 . Roberto Bonino LUSVAL  This work includiding the associated code  is openly licensed via CC BY-SA https://creativecommons.org/licenses/by-sa/4.0/",
+      "scale": 1,
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "defaultPerspective": "pers-HSV7mUpg",
+      "defaultElementBehavior": "fixed",
+      "defaultConnectionDirection": "directed",
+      "elements": [
+        {
+          "_id": "node-0ELXcLOq",
+          "position": {
+            "x": -955.1432868108309,
+            "y": 398.53511701594493
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-a7y5nXmP"
+        },
+        {
+          "_id": "node-2XL1CyR9",
+          "position": {
+            "x": 621.5089160512632,
+            "y": 706.7609276188659
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-98FkS1k9"
+        },
+        {
+          "_id": "node-4YLKd6qi",
+          "position": {
+            "x": 614.8230449476782,
+            "y": 436.5307866000802
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-noO6Z3P7"
+        },
+        {
+          "_id": "node-9Hbc2XAJ",
+          "position": {
+            "x": 578.2157909470615,
+            "y": -207.88446854538861
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-KLTMIhaT"
+        },
+        {
+          "_id": "node-9REjI3dW",
+          "position": {
+            "x": 545.1571761592072,
+            "y": 134.33340025170537
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-l3rMtH54"
+        },
+        {
+          "_id": "node-A4aB7jLL",
+          "position": {
+            "x": -659.461806742067,
+            "y": 212.93346005763476
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-THBJJoa6"
+        },
+        {
+          "_id": "node-B1PoeZcY",
+          "position": {
+            "x": -303.021204629504,
+            "y": -136.81132299129862
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-iX5gcTqm"
+        },
+        {
+          "_id": "node-FSmeOuL3",
+          "position": {
+            "x": -101.010975805508,
+            "y": 153.89779706393938
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-I0FaaaM1"
+        },
+        {
+          "_id": "node-JdKsxCte",
+          "position": {
+            "x": 82.90029023927715,
+            "y": 145.14422182414123
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-2fudlVsx"
+        },
+        {
+          "_id": "node-LkwmTia6",
+          "position": {
+            "x": 446.03788412873973,
+            "y": -432.5072882502156
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ksGqeeZ4"
+        },
+        {
+          "_id": "node-M8IhwJur",
+          "position": {
+            "x": -405.4623597865193,
+            "y": -544.8916735330469
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-IvJGV3IG"
+        },
+        {
+          "_id": "node-OJR8X7tJ",
+          "position": {
+            "x": -588.9835163813273,
+            "y": 607.337696486502
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-urRgbJMz"
+        },
+        {
+          "_id": "node-OMo5fBzv",
+          "position": {
+            "x": 858.203102975438,
+            "y": 54.23152340592757
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-MMKvZcza"
+        },
+        {
+          "_id": "node-Xhg49owU",
+          "position": {
+            "x": 594.7108834052358,
+            "y": -7.62670851164088
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-9TjLly9d"
+        },
+        {
+          "_id": "node-ZDc8ghZx",
+          "position": {
+            "x": 111.59925530068536,
+            "y": 5.009791857568883
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-usj49bua"
+        },
+        {
+          "_id": "node-atW67zud",
+          "position": {
+            "x": 230.5417387102113,
+            "y": -621.6345584663133
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-C94Kugym"
+        },
+        {
+          "_id": "node-b2AnPHM5",
+          "position": {
+            "x": 171.55333868036368,
+            "y": 329.768736797567
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-DMUzO83V"
+        },
+        {
+          "_id": "node-eNeUvH6r",
+          "position": {
+            "x": 65.37820504297932,
+            "y": 139.9217666260482
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-yxLDY7UQ"
+        },
+        {
+          "_id": "node-i8Q7MiGg",
+          "position": {
+            "x": 461.5658628507306,
+            "y": 491.5070401871621
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-8oioAea3"
+        },
+        {
+          "_id": "node-ies64jYk",
+          "position": {
+            "x": -154.88241931630995,
+            "y": 317.8776642976744
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-uGtsV3gd"
+        },
+        {
+          "_id": "node-j50h4lLw",
+          "position": {
+            "x": -457.9353003689024,
+            "y": 22.489722584472915
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-QfpELheL"
+        },
+        {
+          "_id": "node-jRHa2GwF",
+          "position": {
+            "x": -356.0404147780857,
+            "y": 781.0241910516379
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-28LJ7KJw"
+        },
+        {
+          "_id": "node-khP1Ibfx",
+          "position": {
+            "x": 747.2073905757024,
+            "y": 250.53323369557128
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-1N3wKfqQ"
+        },
+        {
+          "_id": "node-klEgdpqi",
+          "position": {
+            "x": 39.722937931332524,
+            "y": 437.79565876301666
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-qL7rNDHt"
+        },
+        {
+          "_id": "node-kvSXmmZ9",
+          "position": {
+            "x": -292.56126301531236,
+            "y": 126.53863760570799
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Ex3BwpvX"
+        },
+        {
+          "_id": "node-oLNKgvJg",
+          "position": {
+            "x": 164.7636070750617,
+            "y": -430.42582381045287
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-LmUeFpYZ"
+        },
+        {
+          "_id": "node-pV8Gbi8c",
+          "position": {
+            "x": -729.2108391964675,
+            "y": -96.09848893563763
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-8sNT82sw"
+        },
+        {
+          "_id": "node-pej6Ukom",
+          "position": {
+            "x": -265.9721378462175,
+            "y": 425.30572986971646
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ShPK6To5"
+        },
+        {
+          "_id": "node-rb6LEJyZ",
+          "position": {
+            "x": -772.6001514963839,
+            "y": -604.1351643452424
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-01WP7Ys2"
+        },
+        {
+          "_id": "node-tkpe00h3",
+          "position": {
+            "x": -123.32173671315695,
+            "y": -1.4647749250492925
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-7SYN27zr"
+        },
+        {
+          "_id": "node-w3zBVLgY",
+          "position": {
+            "x": -462.6113590299592,
+            "y": 267.09169770512096
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-vsCtQtnj"
+        },
+        {
+          "_id": "node-wJIyXmo6",
+          "position": {
+            "x": 288.9105733274921,
+            "y": 713.4631660814158
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-42UR0VHe"
+        },
+        {
+          "_id": "node-wfBiLT5s",
+          "position": {
+            "x": 256.53065162277255,
+            "y": 134.39279466794213
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-FumKewdG"
+        },
+        {
+          "_id": "node-ylnPe3rA",
+          "position": {
+            "x": 50.80600899765893,
+            "y": 584.4746544007063
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-31BbC8QD"
+        },
+        {
+          "_id": "node-zdBrI7D6",
+          "position": {
+            "x": -594.7786910861088,
+            "y": -337.6397096400984
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-DSKAeJOD"
+        }
+      ],
+      "connections": [
+        {
+          "_id": "edge-Anj9THDv",
+          "style": {},
+          "connection": "conn-iMr2rlZt"
+        },
+        {
+          "_id": "edge-J0YzvmZS",
+          "style": {},
+          "connection": "conn-MXcC7WX8"
+        },
+        {
+          "_id": "edge-LeKzahrz",
+          "style": {},
+          "connection": "conn-CQpfksVX"
+        },
+        {
+          "_id": "edge-MfX7w9bO",
+          "style": {},
+          "connection": "conn-Ab9T5U8e"
+        },
+        {
+          "_id": "edge-NPsO0ac6",
+          "style": {},
+          "connection": "conn-HJ8YItby"
+        },
+        {
+          "_id": "edge-O4lFCP8V",
+          "curvature": -0.1997849241519364,
+          "style": {},
+          "connection": "conn-qv1uY3og"
+        },
+        {
+          "_id": "edge-Ox3EAgS6",
+          "curvature": -0.180811305252394,
+          "style": {},
+          "connection": "conn-OkGWpDCF"
+        },
+        {
+          "_id": "edge-P3D8rQbG",
+          "style": {},
+          "connection": "conn-JzrFmHlh"
+        },
+        {
+          "_id": "edge-QbA8UoZn",
+          "style": {},
+          "connection": "conn-CnP8j2Ji"
+        },
+        {
+          "_id": "edge-TquLCGaq",
+          "style": {},
+          "connection": "conn-Za6RQJdl"
+        },
+        {
+          "_id": "edge-Wj19fntU",
+          "style": {},
+          "connection": "conn-g9FSlRKj"
+        },
+        {
+          "_id": "edge-aNnAN7Tt",
+          "style": {},
+          "connection": "conn-iHmGHpwV"
+        },
+        {
+          "_id": "edge-cKTPk6pG",
+          "style": {},
+          "connection": "conn-s36H21wp"
+        },
+        {
+          "_id": "edge-d93tMCwY",
+          "style": {},
+          "connection": "conn-3dZEK5uZ"
+        },
+        {
+          "_id": "edge-pXEd5YHg",
+          "style": {},
+          "connection": "conn-WcBs7ncR"
+        },
+        {
+          "_id": "edge-q1GsB4cZ",
+          "style": {},
+          "connection": "conn-jSbCyU2i"
+        },
+        {
+          "_id": "edge-rJtYnv08",
+          "curvature": -0.053726611575664995,
+          "style": {},
+          "connection": "conn-6f7nVQUK"
+        },
+        {
+          "_id": "edge-wXULQwpz",
+          "style": {},
+          "connection": "conn-V46Omint"
+        }
+      ],
+      "loops": []
+    },
+    {
+      "_id": "map-l0F6m5iO",
+      "name": "Path to democracy",
+      "description": "**Actors**\n[[list \"actor\"]]\n\n**Constraints**\n[[list \"constraint\"]]\n\n**Constructor**\n[[list \"constructor\"]]\n\n**Actions**\n[[list \"action\"]]\n\n**Roles**\n[[list \"role\"]]\n\n\n© 2025 . Roberto Bonino LUSVAL  This work includiding the associated code  is openly licensed via CC BY-SA https://creativecommons.org/licenses/by-sa/4.0/",
+      "scale": 1,
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "defaultPerspective": "pers-vM5jRSIJ",
+      "defaultElementBehavior": "floating",
+      "defaultConnectionDirection": "directed",
+      "elements": [
+        {
+          "_id": "node-0O3lOZCQ",
+          "position": {
+            "x": -200.21908929161742,
+            "y": 321.5916605945654
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-iAOVTvwF"
+        },
+        {
+          "_id": "node-5Zu6t6YT",
+          "position": {
+            "x": 156.66515435889764,
+            "y": 399.5731128641993
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Zvw3JS34"
+        },
+        {
+          "_id": "node-8Lx6gS9G",
+          "position": {
+            "x": -360.6242299111038,
+            "y": -188.15266896672836
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-xRg1jWVR"
+        },
+        {
+          "_id": "node-BiEx7YMw",
+          "position": {
+            "x": -655.728318138974,
+            "y": 23.353021144789608
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-M3uqOLtY"
+        },
+        {
+          "_id": "node-CUdCmOzT",
+          "position": {
+            "x": -142.22851629097673,
+            "y": -159.0332404840447
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-bUffRnRF"
+        },
+        {
+          "_id": "node-DAN9IFef",
+          "position": {
+            "x": -1072.5627657076866,
+            "y": 862.9021363470944
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-nA3PNzAc"
+        },
+        {
+          "_id": "node-KIMm0Zd7",
+          "position": {
+            "x": 784.2096998783336,
+            "y": -535.841212952425
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-14qDAzLG"
+        },
+        {
+          "_id": "node-Q5aGYuFb",
+          "position": {
+            "x": -130.87258698000798,
+            "y": -483.66873311771656
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-84cLipJ1"
+        },
+        {
+          "_id": "node-Qxx42t0d",
+          "position": {
+            "x": 332.84308742535336,
+            "y": 278.5923814646767
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-rGtLtgAv"
+        },
+        {
+          "_id": "node-chbvwtRf",
+          "position": {
+            "x": -229.58680173902758,
+            "y": -319.1900971388048
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-xHRA8DFB"
+        },
+        {
+          "_id": "node-dJqsHkfW",
+          "position": {
+            "x": 31.583990648862667,
+            "y": 188.95248440027277
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-OvKW16Hj"
+        },
+        {
+          "_id": "node-nLBQpaRD",
+          "position": {
+            "x": 319.5613416742072,
+            "y": 543.6475824766179
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-NY7Kuih6"
+        },
+        {
+          "_id": "node-wVETbtkk",
+          "position": {
+            "x": -287.46447491731175,
+            "y": 24.95368763188526
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-AA6a7n8O"
+        },
+        {
+          "_id": "node-xT8Qd02o",
+          "position": null,
+          "pinned": false,
+          "style": {},
+          "element": "elem-ozO6xJWz"
+        }
+      ],
+      "connections": [
+        {
+          "_id": "edge-4w3KC0P1",
+          "style": {},
+          "connection": "conn-kin4g53B"
+        }
+      ],
+      "loops": []
+    },
+    {
+      "_id": "map-DTTAYyRt",
+      "name": "Sustainability (started for ChangeNOW)",
+      "description": "Estuarine mapping from the sustainability related stories collected in the context of changeNOW 2025\n\n**Constraints**\n[[list \"constraint\"]]\n\n**Constructor**\n[[list \"constructor\"]]\n\n**Actors**\n[[list \"actor\"]]\n\n**Actions**\n[[list \"action\"]]\n\n**Roles**\n[[list \"role\"]]\n\n\n© 2025 . Roberto Bonino LUSVAL  This work includiding the associated code  is openly licensed via CC BY-SA https://creativecommons.org/licenses/by-sa/4.0/",
+      "scale": 1,
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "defaultPerspective": "pers-WorvuOnA",
+      "defaultElementBehavior": "fixed",
+      "defaultConnectionDirection": "directed",
+      "elements": [
+        {
+          "_id": "node-1K4W9AcR",
+          "position": {
+            "x": -630.9797509968957,
+            "y": -749.985877483939
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-ebrYlsdb"
+        },
+        {
+          "_id": "node-2s1uwlg2",
+          "position": {
+            "x": 337.94962625547714,
+            "y": -440.05630163165836
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-S9zBoZ7V"
+        },
+        {
+          "_id": "node-383e3Foa",
+          "position": {
+            "x": -393.3862582324623,
+            "y": -149.61964697911668
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Wk1MZsoa"
+        },
+        {
+          "_id": "node-3TKqeMcx",
+          "position": {
+            "x": -641.2043904891715,
+            "y": -962.0758166955004
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-YgrMY82W"
+        },
+        {
+          "_id": "node-5SYPzcjq",
+          "position": {
+            "x": 130.89956843048287,
+            "y": -917.0340011948776
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-t7nNrelw"
+        },
+        {
+          "_id": "node-5iXOgjye",
+          "position": {
+            "x": -1000.1231166837554,
+            "y": -529.141233453905
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-XLpmCf6L"
+        },
+        {
+          "_id": "node-DoFHK6t3",
+          "position": {
+            "x": -960.7447734966835,
+            "y": -278.97321996923034
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-tcMBStvX"
+        },
+        {
+          "_id": "node-EUukkPIz",
+          "position": {
+            "x": 340.48564765911465,
+            "y": -253.2922209869019
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-MVSPrGWk"
+        },
+        {
+          "_id": "node-I9oqSAoO",
+          "position": {
+            "x": -896.0974538199723,
+            "y": -956.5600796354732
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-b6lbRnru"
+        },
+        {
+          "_id": "node-IH8erpJM",
+          "position": {
+            "x": -460.46323576653293,
+            "y": -526.3772069490384
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-qFQtH2SS"
+        },
+        {
+          "_id": "node-JtLowPxj",
+          "position": {
+            "x": -556.3945268653786,
+            "y": -294.9154236417414
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-dTlnm0ot"
+        },
+        {
+          "_id": "node-L6q4QChJ",
+          "position": {
+            "x": 10.377430728684299,
+            "y": -562.0744120908769
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-JaKEzzee"
+        },
+        {
+          "_id": "node-M0OXez3Z",
+          "position": {
+            "x": 220.12429752630425,
+            "y": -604.434552083478
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-EI3jqfU5"
+        },
+        {
+          "_id": "node-MYosjRP0",
+          "position": {
+            "x": -170.42737437473548,
+            "y": -65.81072227083072
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-2fudlVsx"
+        },
+        {
+          "_id": "node-Mhwn9hqd",
+          "position": {
+            "x": -171.33412802472012,
+            "y": -55.85191723115646
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-xQ8me0Wf"
+        },
+        {
+          "_id": "node-MvxxyHvr",
+          "position": {
+            "x": 704.3094663288653,
+            "y": -183.12925444189273
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-C3g4sb7L"
+        },
+        {
+          "_id": "node-N9oK32hW",
+          "position": {
+            "x": 683.3899356818787,
+            "y": -597.2373463417216
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-rpGAVnff"
+        },
+        {
+          "_id": "node-Nmm6iHFm",
+          "position": {
+            "x": -1131.0823124927294,
+            "y": -1336.4988318355956
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-o1iyftc5"
+        },
+        {
+          "_id": "node-NvgIp7Vb",
+          "position": {
+            "x": -1440.234756890243,
+            "y": -1333.1078815379817
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-uKH55du6"
+        },
+        {
+          "_id": "node-OUod15C0",
+          "position": {
+            "x": -1249.1188067700452,
+            "y": -1336.8570045046324
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-TGjyZ27V"
+        },
+        {
+          "_id": "node-TU141Q4T",
+          "position": {
+            "x": 379.35152683694196,
+            "y": -781.5444922285676
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-WWVDrb5R"
+        },
+        {
+          "_id": "node-VR7kSO4B",
+          "position": {
+            "x": -763.3201765955058,
+            "y": -469.8060048374241
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-UO72GI2h"
+        },
+        {
+          "_id": "node-YVN8mawH",
+          "position": {
+            "x": -1346.0804475754162,
+            "y": -1336.0754379350528
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-tQdBk7aB"
+        },
+        {
+          "_id": "node-Z3FeMxdj",
+          "position": {
+            "x": 542.4931518885573,
+            "y": -827.1392127735871
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-rw6Pjpmo"
+        },
+        {
+          "_id": "node-a0IYH6N3",
+          "position": {
+            "x": -162.3934663190353,
+            "y": -798.9705766423682
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-QFTwwDkl"
+        },
+        {
+          "_id": "node-b6BxcwX0",
+          "position": {
+            "x": -490.8618403572276,
+            "y": -835.8475106492438
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-tbtLch4F"
+        },
+        {
+          "_id": "node-dD9KIYDE",
+          "position": {
+            "x": -12.37579916258374,
+            "y": -202.93847444192528
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-3I692uq3"
+        },
+        {
+          "_id": "node-di62uJsJ",
+          "position": {
+            "x": 129.55711051863767,
+            "y": -386.0315750830661
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-gCchlqTO"
+        },
+        {
+          "_id": "node-hmBpKfA8",
+          "position": {
+            "x": 205.99631037645497,
+            "y": -27.419114650860593
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-3kwdsOEG"
+        },
+        {
+          "_id": "node-p82xpYwI",
+          "position": {
+            "x": -494.45058500675316,
+            "y": -133.61737278665302
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-snDpnC4i"
+        },
+        {
+          "_id": "node-pLAlbTX5",
+          "position": {
+            "x": -176.5487879568656,
+            "y": -398.50387008067923
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-lnp5CFJw"
+        },
+        {
+          "_id": "node-q72sLU3M",
+          "position": {
+            "x": -1539.599653586061,
+            "y": -1340.8277988857237
+          },
+          "pinned": true,
+          "style": {
+            "borderColor": "#fff1a2",
+            "borderWidth": 5
+          },
+          "element": "elem-SQrrxQi6"
+        },
+        {
+          "_id": "node-qtbUVtzS",
+          "position": {
+            "x": -327.965273031705,
+            "y": -1010.7558068243338
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-cniGWyV5"
+        },
+        {
+          "_id": "node-rrMdZmFX",
+          "position": {
+            "x": -672.9660676602798,
+            "y": 182.86742904702382
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-XPyg0lKn"
+        },
+        {
+          "_id": "node-u7awruCQ",
+          "position": {
+            "x": 504.69969780831565,
+            "y": -683.799333712948
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-Svp1gULv"
+        },
+        {
+          "_id": "node-uT9h02VM",
+          "position": {
+            "x": -359.9571877180527,
+            "y": -351.2945825332413
+          },
+          "pinned": true,
+          "style": {},
+          "element": "elem-vBUYQYtZ"
+        }
+      ],
+      "connections": [
+        {
+          "_id": "edge-3EeFtgqz",
+          "style": {},
+          "connection": "conn-PGCdG3cn"
+        },
+        {
+          "_id": "edge-MlzvZCPC",
+          "curvature": 0.314029768705893,
+          "style": {},
+          "connection": "conn-wDIoCbXU"
+        },
+        {
+          "_id": "edge-h7sShgwV",
+          "style": {},
+          "connection": "conn-RVzuySHA"
+        },
+        {
+          "_id": "edge-tHG6Fccb",
+          "curvature": 0.2869790390670705,
+          "style": {},
+          "connection": "conn-GWrlTILc"
+        }
+      ],
+      "loops": []
+    },
+    {
+      "_id": "map-zamp6DmD",
+      "name": "Untitled map",
+      "description": "",
+      "scale": 1,
+      "center": {
+        "x": 0,
+        "y": 0
+      },
+      "defaultPerspective": "pers-Ke9eIS3p",
+      "defaultElementBehavior": "fixed",
+      "defaultConnectionDirection": "directed",
+      "elements": [],
+      "connections": [],
+      "loops": []
+    }
+  ],
+  "perspectives": [
+    {
+      "_id": "pers-Ke9eIS3p",
+      "name": "Causal map",
+      "style": "@settings {\n  template: causal-loop;\n}\n\n"
+    },
+    {
+      "_id": "pers-WorvuOnA",
+      "name": "Estuarine",
+      "style": "@controls {\n  toolbar: click;\n\n  top {\n    title {\n      value: \"Estuarine Mapping\";\n    }\n\n    showcase {\n      target: :not(#background);\n      by: \"element type\";\n      as: buttons;\n      multiple: true;\n      default: show-all;\n    }\n\n    showcase {\n      target: element;\n      by: \"level\";\n      as: buttons;\n      multiple: true;\n      default: show-all;\n    }\n  }\n\n  bottom {\n    filter {\n      target: connection;\n      by: \"connection type\";\n      as: dropdown;\n      placeholder: \"connections\";\n      multiple: true;\n      default: show-all;\n    }\n\n    showcase {\n      target: element;\n      by: \"priority\";\n      as: dropdown;\n      placeholder: \" priority\";\n      multiple: true;\n      default: show-all;\n      mode: normal;\n    }\n  }\n}\n\n@settings {\n  direct-decorations: false;\n  layout: static;\n}\n\nelement {\n  size: 70;\n  font-size: 30;\n  font-style: bold;\n  text-align: center;\n  icon-color: lightgrey;\n  shape: hexagon;\n  border-width: 0;\n  border-color: none;\n  popover: \"**{{label}}**  {{image}}  {{description}}  {{energy}} / {{time}}  **Stories : ** {{titles of related stories}}   **Author : ** {{author}}   **Levels : ** {{level}} \";\n}\n\nconnection {\n  popover: \"  **{{Connection Type}}**   {{label}} {{description}}  {{To}}\";\n  text-align: bottom;\n  size: 2;\n  color: black;\n}\n\n/* connections:  */\n[Priority=\"Medium\"] {\n  border-width: 2;\n}\n\n[Priority=\"High\"] {\n  border-width: 6;\n}\n\n/* Actor */\n[\"Element Type\"=\"actor\"] {\n  color: wheat;\n  icon: user;\n  border-color: green;\n}\n\n[\"Element Type\"=\"action\"] {\n  color: salmon;\n  icon: arrow-circle-right;\n  border-color: orange;\n}\n\n[\"Element Type\"=\"constraint\"] {\n  color: yellow;\n  icon: gg;\n  border-color: yellow;\n}\n\n[\"Element Type\"=\"constructor\"] {\n  color: deepskyblue;\n  icon: wrench;\n  border-color: blue;\n}\n\n[\"Element Type\"=\"role\"] {\n  color: #ffecae;\n  icon: Authorbs-LLM  border-color: orange;\n}\n\n[\"Author\"=\"LLM\"] {\n  border-width: 2;\n  border-color: blue;\n}\n\nelement[\"label\"=\"background\"] {\n  image-url: url(https://s3.amazonaws.com/cloud.kumu.io/accounts/190867/1061912/bcbd431b-1595-429b-8f14-aff0aee6aec9.jpg);\n}\n\n[\"Connection Type\"=\"opposes\"] {\n  size: 4;\n  color: red;\n}\n\n[\"Connection Type\"=\"promotes\"] {\n  size: 4;\n  color: green;\n}\n\n[\"Connection Type\"=\"related to\"] {\n  size: 4;\n  color: grey;\n}\n\n#background {\n  layer: background;\n  shape: rectangle;\n  height: 3000;\n  width: 3000;\n  color: transparent;\n  image-size: contain;\n  image-resolution: original;\n  label-visibility: none;\n}\n\n"
+    }
+  ]
+}

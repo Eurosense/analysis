@@ -18,8 +18,8 @@ import os
 IDselect = 1  #set to 1 if you want to select specific metaID
 metaID = "housing"
 
-print ( os.listdir("Data"))
-file_path = "./Data/2026.11.10/CSVExport_d1c06283-3a51-4050-ac6d-ea29ae75f32c"
+print ( os.listdir("../GitClone-stories"))
+file_path = "../GitClone-stories/2026.11.10/CSVExport_d1c06283-3a51-4050-ac6d-ea29ae75f32c"
 ##file_path = "./cca+climate/cca+climate.csv"
 
 # choose how many row for testing
