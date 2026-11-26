@@ -16,10 +16,10 @@ import os
 # file_path = "AI stories/AI stories - stories.csv"
 
 IDselect = 1  #set to 1 if you want to select specific metaID
-metaID = "MVE"
+metaID = "housing"
 
 print ( os.listdir("Data"))
-file_path = "./Data/2026.06.08/CSVExport-2026.06.08_translated.csv"
+file_path = "./Data/2026.11.10/CSVExport_d1c06283-3a51-4050-ac6d-ea29ae75f32c"
 ##file_path = "./cca+climate/cca+climate.csv"
 
 # choose how many row for testing
@@ -47,7 +47,7 @@ print(df.head())
 
 print(df.head())
 
-md_path = "StoryboardTest.md"  #The output file
+md_path = "EG Housing.md"  #The output file
 
 # Each category is recorded as a separate column with a name that starts with category_prefix
 # if the category is assigned to a row, the related column is set to 1, otherwise 0
@@ -84,7 +84,8 @@ with open(md_path, "w", encoding="utf-8") as md_file:
              
             #print ( row["6.4 My experience is from..."])
             if IDselect:  #skip if condition NOT met
-               if  row["meta_ID"] != metaID:
+               # if row("meta_ID") != metaID: #test for exact match
+               if  metaID not in str(row["meta_ID"]): # test the word is present
                # if  row["6.4 My experience is from..."] != "Germany":
                #     continue
                # ageGroup = row["6.6 I am ..."]
