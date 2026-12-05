@@ -9,7 +9,7 @@ from html import escape
 import pandas as pd
 
 stories = "../GitClone-stories"
-file_path = stories + "/2026.11.10/CSVExport_d1c06283-3a51-4050-ac6d-ea29ae75f32c translated.csv"
+file_path = stories + "/2026.12.03/CSVExport_d1c06283-3a51-4050-ac6d-ea29ae75f32cTRANSLATED.csv"
 #file_path = "/mnt/chromeos/shared/GoogleDrive/SharedDrives/PROGETTI VARI/R extraction of stories/Protein transition/FoodRelatedStories.csv"
 output_dir = "storyboard_output"
 
@@ -17,7 +17,7 @@ df = pd.read_csv(file_path)
 
 selected_categories = []
 selected_countries = []
-selected_ids = ["eugr_housing","EG_housing"]
+selected_ids = ["eugr_housing","EG_housing","ECI_housing","EGF_housing"]
 selected_3_1_corners = []
 category_prefix = '1.2 What you described relates mainly to...(pick up to three)_'
 country_prefix = '6.4 My experience is from..._'
